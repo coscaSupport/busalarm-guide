@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>친구가 보낸 시간표 받기 — 버스 운행 알람</title>
+<meta property="og:title" content="버스 운행 알람 — 친구가 보낸 시간표">
+<meta property="og:description" content="누르면 '버스 운행 알람' 앱에 시간표가 바로 저장됩니다">
+<meta property="og:image" content="https://coscasupport.github.io/busalarm-guide/install/icon.png">
+<!--
+  2026-12-05 업데이트 기록 306: 친구에게 시간표 주기 받기 페이지.
+  앱이 보낸 주소 give.html?c=받기번호 로 열린다.
+  - 앱이 깔려 있으면 busalarm://give?c=받기번호 로 앱을 연다(앱이 서버에서 노선을 받아 저장하고 적용 여부를 묻는다).
+  - 앱이 없으면 플레이 스토어로 넘기며, 설치 경로에 bar=받기번호 를 붙여 설치 뒤 처음 열 때 같은 노선을 받게 한다.
+  - 카카오톡 안의 인터넷 창이면 먼저 휴대폰의 기본 인터넷 앱으로 이 페이지를 다시 연다(카카오톡 안에서는 앱 열기가 막힐 수 있음).
+-->
+<style>
+body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:20px;line-height:1.7;color:#212121;word-break:keep-all;overflow-wrap:anywhere;background:#F4F6F4}
+.head{display:flex;align-items:center;gap:14px;margin:4px 0 8px}
+.head img{width:72px;height:72px;border-radius:16px}
+h1{font-size:22px;margin:0;line-height:1.35}
+a.btn{display:block;background:#1B5E20;color:#fff;text-decoration:none;padding:16px;text-align:center;margin:14px 0;font-size:18px;font-weight:bold}
+a.btn2{display:block;background:#fff;color:#1B5E20;border:2px solid #1B5E20;text-decoration:none;padding:12px;text-align:center;margin:10px 0;font-size:16px;font-weight:bold}
+/* 2026-11-25 코스카님: 문단마다 사각 테두리(접힌 귀퉁이 없음) - 가독성 */
+p{border:1px solid #CFD8DC;background:#fff;padding:10px 12px;margin:8px 0}
+.bad{border-color:#E53935;color:#C62828}
+</style>
+</head>
+<body>
+
+<div class="head">
+<img src="install/icon.png" alt="버스 운행 알람 아이콘">
+<h1>친구가 보낸<br>시간표</h1>
+</div>
+
+<div id="ok">
+<a class="btn" id="open" href="#">앱에서 시간표 받기</a>
+<p>'버스 운행 알람' 앱이 있으면 앱이 열리면서 시간표가 저장되고, 기본 노선으로 적용할지 묻습니다.</p>
+<p>앱이 없으면 플레이 스토어가 열립니다. 설치한 뒤 앱을 처음 열면 시간표가 저절로 들어갑니다.</p>
+<a class="btn2" id="store" href="#">플레이 스토어 열기</a>
+</div>
+
+<p class="bad" id="bad" style="display:none">받기 번호가 없거나 맞지 않습니다. 받은 주소를 그대로 다시 눌러 주세요.</p>
+
+<script>
+(function () {
+  var PKG = 'com.coscalabs.busalarm';
+  var STORE = 'https://play.google.com/store/apps/details?id=' + PKG;
+  var m = /[?&]c=([A-Za-z0-9]{8})(?:&|$)/.exec(location.search);
+  if (!m) {
+    document.getElementById('ok').style.display = 'none';
+    document.getElementById('bad').style.display = 'block';
+    return;
+  }
+  var code = m[1].toUpperCase();
+  var ua = navigator.userAgent || '';
+  // 카카오톡 안의 인터넷 창이면 기본 인터넷 앱으로 이 페이지를 다시 연다.
+  if (/KAKAOTALK/i.test(ua)) {
+    location.href = 'kakaotalk://web/openExternal?url=' + encodeURIComponent(location.href);
+    return;
+  }
+  var store = STORE + '&referrer=' + encodeURIComponent('bar=' + code);
+  var intent = 'intent://give?c=' + code + '#Intent;scheme=busalarm;package=' + PKG
+      + ';S.browser_fallback_url=' + encodeURIComponent(store) + ';end';
+  var isAndroid = /Android/i.test(ua);
+  document.getElementById('open').href = isAndroid ? intent : store;
+  document.getElementById('store').href = store;
+  // 주소를 누르고 들어왔으면 한 번은 저절로 앱을 연다(안 열리면 위 단추를 누르면 됨).
+  if (isAndroid) {
+    setTimeout(function () { location.href = intent; }, 300);
+  }
+})();
+</script>
+</body>
+</html>
