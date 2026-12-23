@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>친구에게 보내기 · 운행 알림 도움말</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:16px 16px 32px;line-height:1.7;color:#212121;word-break:keep-all;overflow-wrap:anywhere;background:#F3F5F7}
+h1{font-size:22px;margin:4px 0 8px}
+h2{font-size:17px;margin:0 0 8px;color:#1B5E20}
+.way{background:#E4F2E0;color:#1B5E20;font-weight:bold;font-size:14px;padding:8px 12px;margin:8px 0 12px}
+.card{background:#fff;border:1px solid #E1E5EA;padding:12px 14px;margin:12px 0;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
+.card img{display:block;max-width:100%;width:330px;margin:4px auto 10px;border:1px solid #E1E5EA}
+ul{margin:0;padding-left:20px}li{margin:5px 0}
+.figtext p{margin:4px 0}
+a.btn{display:block;background:#1B5E20;color:#fff;text-decoration:none;padding:12px;text-align:center;margin:10px 0}
+a.row{display:block;background:#fff;border:1px solid #E1E5EA;color:#212121;text-decoration:none;padding:10px 14px;margin:8px 0}
+a.row b{display:block;font-size:16px}a.row span{font-size:13px;color:#607D8B}
+/* 2026-11-25 코스카님: 문단마다 사각 테두리(접힌 귀퉁이 없음) - 가독성 */
+p:not(.sub):not(.lead),li{border:1px solid #CFD8DC;background:#fff;padding:10px 12px;margin:8px 0;border-radius:0}
+ul{list-style:none;padding-left:0}
+ol{padding-left:0;list-style-position:inside}
+</style>
+</head>
+<body>
+<h1>친구에게 보내기</h1>
+<div class="way">메뉴 → 친구에게 보내기</div>
+<div class="card"><h2>친구에게 보내기 메뉴</h2><img src="img/help_menu_2.webp?v=3" alt="친구에게 보내기 메뉴"><div class="figtext"><p>① 앱 추천하기 : 이 앱을 소개하는 글과 주소를 보냅니다.</p><p>② 시간표 보내기 : 내가 저장해 둔 노선 시간표를 보냅니다.</p></div></div>
+<div class="card"><h2>앱 추천하기</h2><img src="img/help_share_1.webp?v=3" alt="앱 추천하기"><div class="figtext"><p>① 내용 : 소개 글입니다. 수정해서 보낼 수 있습니다. 아래 회색 칸의 주소는 바꿀 수 없으며 글 뒤에 붙습니다.</p><p>② 노선 선택 : 저장된 노선 하나를 선택하면 그 시간표를 함께 보냅니다. 선택하지 않으면 소개 글만 보냅니다. 경유지가 있는 노선이면 경유지도 함께 보낼지 정할 수 있습니다.</p><p>③ 보내기 : 카카오톡 · 문자 등 보낼 앱을 선택하는 창이 뜨고, 받는 사람은 그 앱에서 선택합니다.</p><p>친구가 이 주소로 30일 이내에 앱을 새로 설치하면 100 크레딧이 추가됩니다.</p></div></div>
+<div class="card"><h2>시간표 보내기</h2><img src="img/help_share_2.webp?v=3" alt="시간표 보내기"><div class="figtext"><p>① 보유 크레딧 : 보내기 1회에 20 크레딧을 씁니다.</p><p>② 줄 노선 : 보낼 노선을 선택합니다.</p><p>③ 경유지 포함 : 켜면 경유지도 함께 갑니다. 경유지가 있는 노선에만 보입니다.</p><p>④ 보내기 : 보낼 앱을 선택하는 창이 뜹니다.</p><p>친구가 받은 주소를 누르면 &#x27;버스 운행 알람&#x27; 앱에 그 시간표가 바로 저장됩니다. 앱이 없으면 플레이 스토어로 연결되고, 설치하면 자동으로 들어갑니다.</p></div></div>
+<div class="card"><h2>자세한 설명</h2><ul><li>앱 추천하기에서 노선을 함께 보내면, 받은 분이 글 속 주소로 앱을 설치하고 처음 열 때 그 시간표가 자동으로 저장되고 기본 노선으로 적용할지 묻습니다.</li><li>보낼 글은 클립보드에도 들어가 있어 붙여 넣을 수도 있습니다.</li><li>함께 보낸 노선 시간표는 받는 분이 받아 갈 수 있도록 서버에 보관됩니다. 받는 사람의 번호와 소개 글은 서버로 보내지 않습니다.</li><li>노선의 공휴일 기준이 있으면 함께 갑니다.</li></ul></div>
+<a class="btn" href="index.html">다른 도움말 보기</a>
+</body>
+</html>
