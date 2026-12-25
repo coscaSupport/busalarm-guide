@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>루트가이드 개인정보처리방침</title>
+<style>
+  body { font-family: -apple-system, "Noto Sans KR", sans-serif;
+         line-height: 1.8; max-width: 760px; margin: 0 auto;
+         padding: 24px 18px 64px; color: #222; background: #fff; }
+  h1 { font-size: 1.5rem; border-bottom: 2px solid #333; padding-bottom: 10px; }
+  h2 { font-size: 1.15rem; margin-top: 36px; color: #1a4d8f; }
+  p, li { font-size: 1rem; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 12px; }
+  th, td { border: 1px solid #ccc; padding: 8px 10px;
+           font-size: 0.95rem; text-align: left; vertical-align: top; }
+  th { background: #f3f5f8; white-space: nowrap; }
+  .box { background: #f7f9fc; border-left: 4px solid #1a4d8f;
+         padding: 14px 16px; margin: 18px 0; }
+  .date { color: #666; font-size: 0.9rem; margin-top: 40px;
+          border-top: 1px solid #ddd; padding-top: 14px; }
+/* 2026-11-25 코스카님: 문단마다 사각 테두리(접힌 귀퉁이 없음) - 가독성 */
+p:not(.sub):not(.lead),li{border:1px solid #CFD8DC;background:#fff;padding:10px 12px;margin:8px 0;border-radius:0}
+ul{list-style:none;padding-left:0}
+ol{padding-left:0;list-style-position:inside}
+</style>
+</head>
+<body>
+
+<h1>루트가이드(RouteGuide) 개인정보처리방침</h1>
+
+<div class="box">
+<strong>요약</strong><br>
+이 앱은 회원 가입이 없습니다.
+기록한 길, 안내 지점, 녹음은 휴대폰 안에 저장되고, 사용자가 의뢰를 보낼 때만 휴대폰 밖으로 나갑니다.
+앱에서 의뢰를 보낼 때는 무엇을 보내는지 먼저 보여 드리고 동의를 받습니다. 전화번호는 적지 않아도 됩니다.
+광고가 없고, 받은 자료를 팔지 않습니다.
+</div>
+
+<h2>1. 위치 정보</h2>
+<ul>
+  <li>길 안내와 노선 기록을 위해 휴대폰의 정확한 위치를 씁니다. 안내나 기록을 켜 둔 동안에는 화면이 꺼져 있거나 다른 앱을 쓰는 중에도 위치를 씁니다.</li>
+  <li>안내할 때 쓰는 현재 위치는 휴대폰 안에서만 계산하고 개발자의 서버로 보내지 않습니다.</li>
+  <li>사용자가 기록한 노선에는 지나간 길의 위치와 시각이 들어 있습니다. 이 노선 파일은 사용자가 의뢰를 보낼 때만 나갑니다.</li>
+</ul>
+
+<h2>2. 휴대폰 밖으로 보내는 자료</h2>
+<p>개발자의 서버(구글 시트와 구글 드라이브)로 보내는 자료는 암호화된 연결(https)로 보냅니다.</p>
+<table>
+  <tr><th>언제</th><th>무엇을</th><th>왜</th></tr>
+  <tr>
+    <td>앱으로 의뢰 보내기<br>(동의하고 보내기를 누를 때만)</td>
+    <td>기기 번호, 설치 번호, 앱 버전, 노선 이름, 요청 내용, 노선 파일(기록한 길의 위치와 시각, 안내 지점, 직접 넣은 카메라, 직접 녹음한 음성). 전화번호는 따로 선택한 경우만</td>
+    <td>노선을 만들거나 바로잡아 그 휴대폰으로 보내 드리고, 의뢰를 마구 보내는 것을 막기 위해</td>
+  </tr>
+  <tr>
+    <td>의뢰에 동의한 뒤 앱을 열 때,<br>노선을 받을 때, 의뢰를 취소할 때</td>
+    <td>기기 번호, 의뢰 번호나 노선 발급 번호</td>
+    <td>답이 왔는지 확인하고 완성된 노선을 받기 위해</td>
+  </tr>
+  <tr>
+    <td>공식 노선 검색</td>
+    <td>찾는 번호나 정류소 이름, 설치 번호</td>
+    <td>경기도 버스 정보를 대신 찾아 드리고 하루 검색 횟수를 세기 위해. 무엇을 찾았는지는 적어 두지 않습니다</td>
+  </tr>
+  <tr>
+    <td>카카오톡, 전자우편, 다른 앱으로 의뢰 보내기</td>
+    <td>사용자가 직접 보내는 글과 노선 파일. 글에는 기기 번호와 전화번호가 들어 있습니다</td>
+    <td>사용자가 선택한 앱이 보냅니다</td>
+  </tr>
+</table>
+<ul>
+  <li>기기 번호: 안드로이드가 앱마다 주는 번호를 되돌릴 수 없게 바꾼 16자리입니다. 보내 드린 노선이 그 휴대폰에서만 열리게 하는 데 씁니다.</li>
+  <li>설치 번호: 앱을 처음 쓸 때 앱이 만든 뜻 없는 번호입니다.</li>
+  <li>그 밖에 새 버전 번호와 사용이 멈춘 노선 번호를 확인하려고 개발자의 서버와 깃허브에 묻습니다. 이때 앱에 있는 자료는 보내지 않습니다.</li>
+</ul>
+
+<h2>3. 다른 회사의 서비스</h2>
+<ul>
+  <li>구글: 의뢰 자료를 보관하는 구글 시트와 구글 드라이브, 서버로 쓰는 구글 앱스 스크립트. 자료는 구글의 해외 서버에 보관될 수 있습니다.</li>
+  <li>카카오맵: 지도를 보여 줍니다. 지도를 불러오는 동안 카카오가 처리하는 내용은 카카오의 개인정보처리방침을 따릅니다.</li>
+  <li>경기도 버스 정보(공공데이터포털): 찾는 번호나 정류소 이름만 전달합니다. 기기 번호와 설치 번호는 전달하지 않습니다.</li>
+  <li>깃허브: 안내 페이지와 확인용 번호 목록을 내려받습니다.</li>
+</ul>
+<p>인터넷으로 연결할 때 휴대폰의 인터넷 주소(IP)가 위 회사의 서버에 남을 수 있습니다. 그 밖에 받은 자료를 다른 회사나 다른 사람에게 넘기지 않습니다.</p>
+
+<h2>4. 보관 기간과 삭제</h2>
+<ul>
+  <li>답을 받기 전에는 앱에서 의뢰를 취소할 수 있습니다. 취소하면 전화번호와 요청 내용을 바로 지우고 노선 파일은 구글 드라이브의 휴지통으로 옮깁니다.</li>
+  <li>처리가 끝난 의뢰는 30일이 지나면 전화번호와 요청 내용을 지우고 노선 파일을 휴지통으로 옮깁니다. 휴지통은 구글이 30일 뒤에 비웁니다.</li>
+  <li>노선 이름, 의뢰한 날짜, 기기 번호, 설치 번호, 보내 드린 노선의 발급 번호는 노선을 다시 보내 드리거나 잘못된 사용을 막기 위해 남겨 두며, 삭제를 요청하시면 지웁니다.</li>
+  <li>검색 횟수를 센 표는 다음 날 지우고, 사람을 알 수 없는 하루 합계만 남깁니다.</li>
+  <li>휴대폰의 구글 백업을 켜 두셨으면 앱 설정과 녹음이 사용자 본인의 구글 계정에 백업될 수 있습니다. 개발자는 볼 수 없습니다.</li>
+  <li>휴대폰 안의 노선과 녹음은 앱에서 지울 수 있습니다. 문서 폴더에 만든 백업 파일은 앱을 지워도 남으므로 직접 지워야 합니다.</li>
+</ul>
+
+<h2>5. 자료 삭제를 요청하는 방법</h2>
+<ol>
+  <li>앱의 메뉴 → 설정 → 기기에서 기기 번호를 누르면 번호가 복사됩니다.</li>
+  <li>coscalabs@gmail.com 으로 "루트가이드 자료 삭제 요청"이라고 적고 기기 번호를 함께 보내 주십시오.</li>
+  <li>서버에 있는 그 기기의 자료를 모두 지우고 답장을 드립니다.</li>
+</ol>
+
+<h2>6. 앱이 요구하는 권한</h2>
+<table>
+  <tr><th>권한</th><th>쓰는 곳</th></tr>
+  <tr><td>위치(정확한 위치, 항상 허용)</td><td>길 안내와 노선 기록. 화면이 꺼져도 안내가 이어지게 합니다</td></tr>
+  <tr><td>마이크</td><td>사용자가 음성 메모나 안내 음성을 직접 녹음할 때만 씁니다</td></tr>
+  <tr><td>음악·오디오, 저장 공간</td><td>안내에 쓸 소리와 백업 파일을 읽습니다</td></tr>
+  <tr><td>알림</td><td>안내나 기록이 켜져 있는 것을 보여 줍니다</td></tr>
+  <tr><td>인터넷</td><td>지도, 노선 검색, 의뢰 보내기와 받기</td></tr>
+</table>
+
+<h2>7. 방침이 바뀔 때</h2>
+<p>바뀐 내용과 날짜를 이 쪽에 적습니다. 새로운 자료를 받게 되면 앱에서 다시 동의를 받습니다.</p>
+
+<h2>8. 문의</h2>
+<ul>
+  <li>개발자: 코스카(coscalabs)</li>
+  <li>전자우편: coscalabs@gmail.com</li>
+</ul>
+
+<p class="date">시행일: 2026년 12월 25일</p>
+
+</body>
+</html>
