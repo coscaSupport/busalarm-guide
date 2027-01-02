@@ -69,7 +69,9 @@ css.textContent = '.wrap{position:relative;max-width:404px;margin:0 auto}'
   + '.hint{padding:8px 14px;font-weight:700;color:#C62828;text-align:center}'
   + '.more{margin-bottom:10px}.more summary{cursor:pointer;list-style:none;text-align:center;font-weight:700;color:#1B3A93;background:linear-gradient(#fff,#E9F0F6)}'
   + '.more summary::-webkit-details-marker{display:none}.more summary:after{content:" ▼"}.more[open] summary:after{content:" ▲"}'
-  + '.pop b{display:block;color:#2E7D32}';
+  + '.pop b{display:block;color:#2E7D32}'
+  + '.go{display:block;margin:5px -5px -3px auto;padding:3px 8px;border:1px solid #A5CFA8;border-radius:6px;background:#F1F8F1;color:#2E7D32;font:600 12px/1.5 system-ui,sans-serif;cursor:pointer}'
+  + '.n .go{float:right;margin:-2px -4px 4px 8px}';
 document.head.appendChild(css);
 
 // 그림 아래의 번호 설명을 접는 칸에 넣는다.
@@ -77,7 +79,13 @@ function fold(pic) {
   var more = document.createElement('details');
   more.className = 'more';
   more.innerHTML = '<summary class="box">번호별 자세한 설명 모두 보기</summary>';
-  while (pic.nextElementSibling && pic.nextElementSibling.classList.contains('n')) more.appendChild(pic.nextElementSibling);
+  while (pic.nextElementSibling && pic.nextElementSibling.classList.contains('n')) {
+    var row = pic.nextElementSibling;
+    // 도움말 찾기가 이 이름으로 찾아온다.
+    row.id = 'n' + pic.querySelector('img').getAttribute('src').replace(/^.*\/|\.webp.*$/g, '') + '-' + row.querySelector('i').textContent;
+    row.querySelector('div').insertAdjacentHTML('afterbegin', '<button type="button" class="go">그림으로 가기</button>');
+    more.appendChild(row);
+  }
   pic.after(more);
   var hint = document.createElement('div');
   hint.className = 'box hint';
@@ -91,7 +99,7 @@ function textOf(wrap, n) {
   for (var i = 0; i < rows.length; i++)
     if (rows[i].querySelector('i').textContent === n) {
       var text = rows[i].querySelector('div').cloneNode(true);
-      text.querySelectorAll('.l').forEach(function (e) { e.remove(); });
+      text.querySelectorAll('.l,.go').forEach(function (e) { e.remove(); });
       return text.innerHTML;
     }
   return '';
@@ -175,7 +183,7 @@ function open(target) {
   pop = document.createElement('div');
   pop.className = 'pop';
   pop.setAttribute('role', 'status');
-  pop.innerHTML = textOf(wrap, box.dataset.n);
+  pop.innerHTML = textOf(wrap, box.dataset.n) + '<button type="button" class="go">자세한 설명 보기</button>';
   wrap.appendChild(pop);
   var W = wrap.clientWidth, w = pop.offsetWidth, h = pop.offsetHeight, gap = 40;
   var l = box.offsetLeft, t = box.offsetTop, bw = box.offsetWidth, bh = box.offsetHeight;
@@ -201,7 +209,30 @@ function open(target) {
   pop.style.left = x + 'px';
   pop.style.top = y + 'px';
 }
+// 그 그림의 접힌 칸을 펴고, 누르던 번호의 자세한 설명으로 옮겨 간다.
+function goLong(wrap, n) {
+  var more = wrap.parentNode.nextElementSibling;
+  more.open = true;
+  more.querySelectorAll('.n').forEach(function (row) {
+    if (row.querySelector('i').textContent === n) row.scrollIntoView();
+  });
+}
 document.addEventListener('click', function (e) {
+  var go = e.target.closest('.go'), row = go && go.closest('.n');
+  if (row) {
+    // 그림의 그 번호로 돌아가 풍선 설명을 띄운다.
+    var spot = row.parentNode.previousElementSibling.querySelector('.hot[data-n="' + row.querySelector('i').textContent + '"]');
+    close();
+    spot.scrollIntoView({ block: 'center' });
+    open(spot);
+    return;
+  }
+  if (go) {
+    var wrap = box.parentNode, n = box.dataset.n;
+    close();
+    goLong(wrap, n);
+    return;
+  }
   var hot = e.target.closest('.hot'), was = box;
   if (hot) hot = hot.parentNode.querySelector('.hot[data-n="' + hot.dataset.n + '"]');
   close();
@@ -213,10 +244,13 @@ addEventListener('resize', function () { if (innerWidth !== width) { width = inn
 
 // 쪽이 열리면 지금 보이는 그림의 1번 설명을 미리 띄운다. 1번이 화면 밖이면 보이는 것 가운데 첫 번호를 띄운다.
 function showFirst() {
+  if (document.querySelector('main.finding')) return;
   var goal = location.hash && document.getElementById(location.hash.slice(1));
   var nav = performance.getEntriesByType('navigation')[0];
   // 설명을 접어 자리가 바뀌었으므로 물음표가 가리킨 곳으로 다시 맞춘다. 뒤로 와서 보던 자리는 그대로 둔다.
   if (goal && !(nav && nav.type === 'back_forward')) goal.scrollIntoView();
+  // 도움말 찾기에서 번호 설명으로 온 때에는 접힌 칸을 펴고 그 설명을 보인다.
+  if (goal && goal.classList.contains('n')) { goal.parentNode.open = true; goal.scrollIntoView(); return; }
   var hots = document.querySelectorAll('.hot:not(.c)');
   for (var i = 0; i < hots.length; i++) {
     var b = hots[i].getBoundingClientRect();
