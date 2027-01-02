@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,30 +19,30 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>공식 노선 검색</h1><div class="way">메뉴 &gt; 노선 관리 &gt; 공식 노선 검색</div></div>
 <h2 id="f8">검색 창</h2>
 <div class="box pic"><img src="img/08.webp" width="404" height="659" alt="검색 창"></div>
-<div class="box n"><i>1</i><div><b>안내 글</b>지금 할 일과 오늘 남은 검색 횟수가 보입니다.</div></div>
-<div class="box n"><i>2</i><div><b>번호</b>버스 번호를 입력합니다.</div></div>
-<div class="box n"><i>3</i><div><b>정류소명</b>정류소 이름으로도 찾습니다. 번호와 함께 입력하면 그 정류소를 지나는 그 번호만 나옵니다.</div></div>
-<div class="box n"><i>4</i><div><b>검색</b>누르면 찾습니다. 한 번 누를 때마다 오늘 검색 횟수가 하나 줄어듭니다.</div></div>
-<div class="box n"><i>5</i><div><b>되는 지역</b>지금 검색할 수 있는 지역입니다.</div></div>
+<div class="box n"><i>1</i><div><b>안내 글</b>지금 할 일과 오늘 남은 검색 횟수가 보입니다.<p class="l">누른 칸에 따라 글이 바뀝니다. 번호 칸을 누르면 번호를 입력하라는 글과 오늘 남은 검색 수가, 찾고 나면 다음에 할 일이 나옵니다.</p><p class="l">찾지 못했거나 오늘 쓸 수 있는 수를 모두 쓴 때에도 이곳에 나옵니다. 막히면 이 글부터 확인합니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>번호</b>버스 번호를 입력합니다.<p class="l">'5100'처럼 번호만 넣으면 됩니다. '5100-1'처럼 줄이 있는 번호도 그대로 넣습니다.</p><p class="l">같은 번호의 버스가 여러 도시에 있을 수 있습니다. 많이 나오면 노선유형으로 줄이거나 정류소명을 함께 넣습니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>정류소명</b>정류소 이름으로도 찾습니다. 번호와 함께 입력하면 그 정류소를 지나는 그 번호만 나옵니다.<p class="l">번호를 모르거나 같은 번호가 많을 때 씁니다. 정류소 이름만 넣으면 그 이름이 들어간 정류소가 모두 나옵니다.</p><p class="l">'시청'처럼 짧으면 너무 많이 나옵니다. '용인시청'처럼 정확하게 넣을수록 빨리 찾습니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>검색</b>누르면 찾습니다. 한 번 누를 때마다 오늘 검색 횟수가 하나 줄어듭니다.<p class="l">번호로 찾든 정류소로 찾든 이 단추를 한 번 누르는 것이 한 번입니다. 인터넷이 끊겨 실패한 검색은 세지 않지만, 찾는 노선이 없다고 나온 검색은 한 번으로 셉니다.</p><p class="l">나온 정류소를 이것저것 눌러 보는 것은 검색 수에 들어가지 않습니다.</p><p class="l">수는 다음 날 다시 채워집니다. 급하게 여러 번 누르지 말고 결과가 나온 뒤에 누릅니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>되는 지역</b>지금 검색할 수 있는 지역입니다.<p class="l">경기도 밖의 노선은 번호가 맞아도 나오지 않습니다. 필요한 노선은 메뉴 &gt; 노선 제작 요청에서 보내 주십시오.</p></div></div>
 <h2 id="f9">정류소 목록</h2>
 <div class="box pic"><img src="img/09.webp" width="404" height="635" alt="정류소 목록"></div>
-<div class="box n"><i>1</i><div><b>정류소 목록</b>타는 정류소를 누르면 그곳을 지나는 노선이 나옵니다. 정류소를 누르는 것은 검색 횟수에 세지 않습니다.</div></div>
-<div class="box n"><i>2</i><div><b>다시 검색</b>입력 칸으로 돌아갑니다.</div></div>
+<div class="box n"><i>1</i><div><b>정류소 목록</b>타는 정류소를 누르면 그곳을 지나는 노선이 나옵니다. 정류소를 누르는 것은 검색 횟수에 세지 않습니다.<p class="l">이름이 같은 정류소가 길 양쪽에 하나씩 있는 때가 많습니다. 찾는 노선이 없으면 목록으로 돌아와 다른 곳을 눌러 봅니다.</p><p class="l">번호도 함께 넣었으면 그 정류소를 지나는 노선 가운데 그 번호가 들어간 것만 나옵니다.</p><p class="l">목록이 길면 아래로 밀어서 더 봅니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>다시 검색</b>입력 칸으로 돌아갑니다.<p class="l">이름이나 번호를 고쳐서 처음부터 다시 찾을 때 누릅니다. 이 단추를 누르는 것만으로는 횟수가 줄지 않고, 검색을 눌러야 줄어듭니다.</p></div></div>
 <h2 id="f10">노선 목록</h2>
 <div class="box pic"><img src="img/10.webp" width="404" height="701" alt="노선 목록"></div>
-<div class="box n"><i>1</i><div><b>노선유형</b>같은 번호가 많을 때 유형으로 줄여 봅니다.</div></div>
-<div class="box n"><i>2</i><div><b>노선 목록</b>저장할 노선을 누릅니다. 번호가 같아도 지역과 기점·종점이 다를 수 있으니 확인한 뒤 누릅니다.</div></div>
+<div class="box n"><i>1</i><div><b>노선유형</b>같은 번호가 많을 때 유형으로 줄여 봅니다.<p class="l">직행좌석, 일반, 마을버스 같은 종류입니다. 누르면 지금 나온 노선의 종류가 펼쳐지고, 하나를 선택하면 그 종류만 남습니다.</p><p class="l">노선이 하나도 안 보이면 노선유형을 다른 것으로 바꿔 봅니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>노선 목록</b>저장할 노선을 누릅니다. 번호가 같아도 지역과 기점·종점이 다를 수 있으니 확인한 뒤 누릅니다.<p class="l">한 줄에 번호, 지역, 기점과 종점이 나옵니다. 번호만 보고 누르지 말고 내가 다니는 기점과 종점이 맞는지 확인합니다.</p><p class="l">누르면 바로 저장되지 않고 저장할지 묻는 창이 먼저 나옵니다.</p><p class="l">저장해 둘 수 있는 수가 다 찼거나 오늘 저장할 수를 모두 썼으면 위쪽 안내 글에 그 까닭이 나옵니다.</p></div></div>
 <h2 id="f11">저장 확인</h2>
 <div class="box pic"><img src="img/11.webp" width="404" height="430" alt="저장 확인"></div>
-<div class="box n"><i>1</i><div><b>노선 확인</b>저장할 노선입니다. 정류소로 찾았으면 그 정류소 이름도 보입니다.</div></div>
-<div class="box n"><i>2</i><div><b>남은 저장</b>오늘 더 저장할 수 있는 수입니다.</div></div>
-<div class="box n"><i>3</i><div><b>저장</b>노선과 정류장을 저장합니다. 저장이 끝나면 안내 자동 설치 창이 이어서 열립니다.</div></div>
+<div class="box n"><i>1</i><div><b>노선 확인</b>저장할 노선입니다. 정류소로 찾았으면 그 정류소 이름도 보입니다.<p class="l">번호와 경유 정류소를 마지막으로 확인합니다. 다른 노선이면 취소를 누르고 목록에서 다시 고릅니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>남은 저장</b>오늘 더 저장할 수 있는 수입니다.<p class="l">'오늘은 더 저장할 수 없습니다'라고 나오면 이번이 오늘의 마지막 저장입니다.</p><p class="l">오늘 저장했다가 삭제한 노선은 오늘 다시 저장해도 한 번 더 세지 않습니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>저장</b>노선과 정류장을 저장합니다. 저장이 끝나면 안내 자동 설치 창이 이어서 열립니다.<p class="l">노선이 지나는 길과 모든 정류장을 받아 휴대폰에 저장합니다. 저장한 뒤에는 인터넷이 없어도 이 노선을 열 수 있습니다.</p><p class="l">이어서 열리는 안내 자동 설치 창에서 설치까지 마쳐야 음성 안내가 나옵니다. 그냥 닫았다면 저장된 노선의 점 세 개에서 다시 열 수 있습니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d4-1">지금은 경기도 버스 노선만 됩니다. 서울, 인천, 각 지방은 아직 준비되지 않았습니다. 요청이 많은 지역은 노선을 제작해 추가합니다.</div>
-<div class="box d" id="d4-2">하루에 검색하고 저장할 수 있는 수와 저장해 둘 수 있는 노선 수가 정해져 있습니다. 남은 수는 검색 창에 보입니다.</div>
-<div class="box d" id="d4-3">저장해 둘 수 있는 수가 다 찼으면 하나를 삭제해야 새로 저장할 수 있습니다. 제작해 드린 노선은 여기에 세지 않습니다.</div>
+<div class="box d" id="d4-1"><b>경기도 밖의 노선</b><p class="l">서울과 경기도를 오가는 노선은 경기도에 등록된 것만 나옵니다. 번호를 정확히 넣어도 없으면 등록된 곳이 다른 노선입니다.</p><p class="l">꼭 필요하면 새 노선 제작 요청에 회사명이나 지역명, 번호, 기점과 종점을 적어 보냅니다.</p></div>
+<div class="box d" id="d4-2"><b>하루에 쓸 수 있는 수</b><p class="l">검색하는 수와 저장하는 수를 따로 셉니다. 여러 사람이 함께 쓰는 공공데이터라 하루에 쓸 수 있는 양이 정해져 있기 때문입니다.</p><p class="l">같은 날 저장했다가 삭제한 노선을 다시 저장하는 것은 세지 않습니다.</p></div>
+<div class="box d" id="d4-3"><b>저장해 둘 수 있는 수</b><p class="l">검색해서 저장한 노선만 셉니다. 직접 기록한 노선과 제작해 드린 노선은 몇 개든 둘 수 있습니다.</p><p class="l">자리가 없으면 저장된 노선에서 쓰지 않는 검색 노선을 하나 삭제한 뒤 저장합니다. 삭제하기 전에 노선 백업을 해 두면 나중에 되살릴 수 있습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

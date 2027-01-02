@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,26 +19,26 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>안내 수정</h1><div class="way">첫 화면에서 표지판이나 노선을 길게 누르기</div></div>
 <h2 id="f23">표지판을 길게 누른 창</h2>
 <div class="box pic"><img src="img/23.webp" width="404" height="748" alt="표지판을 길게 누른 창"></div>
-<div class="box n"><i>1</i><div><b>안내 문구</b>이 자리에서 말하는 내용입니다.</div></div>
-<div class="box n"><i>2</i><div><b>남은 횟수</b>이 노선에서 더 바꿀 수 있는 수입니다.</div></div>
-<div class="box n"><i>3</i><div><b>사용 여부</b>사용 안 함을 누르면 표지판만 남고 말하지 않습니다.</div></div>
-<div class="box n"><i>4</i><div><b>방향 변경</b>좌회전, 우회전, 직진, 유턴 가운데 맞는 것을 누릅니다. 같은 교차로의 다른 거리 안내도 함께 바뀝니다.</div></div>
-<div class="box n"><i>5</i><div><b>처음으로</b>처음 방향으로 되돌립니다.</div></div>
+<div class="box n"><i>1</i><div><b>안내 문구</b>이 자리에서 말하는 내용입니다.<p class="l">소리로 나오는 말이 그대로 적혀 있습니다. 방향을 바꾸면 이 글도 함께 바뀝니다.</p><p class="l">글자를 직접 고칠 수는 없습니다. 다른 말이 필요하면 '이 노선 요청'으로 보내 주십시오.</p></div></div>
+<div class="box n"><i>2</i><div><b>남은 횟수</b>이 노선에서 더 바꿀 수 있는 수입니다.<p class="l">앞의 숫자가 남은 수, 뒤의 숫자가 처음 정해진 수입니다. 안내를 켜고 끄는 수와 방향을 바꾸는 수는 따로 있습니다.</p><p class="l">0이 되면 단추가 눌리지 않습니다. 다른 노선의 횟수는 그대로입니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>사용 여부</b>사용 안 함을 누르면 표지판만 남고 말하지 않습니다.<p class="l">누르면 바로 저장되고 표지판이 회색 바탕에 빨간 빗금으로 바뀝니다. 따로 저장을 누를 필요가 없습니다.</p><p class="l">다시 말하게 하려면 그 회색 표지판을 꾹 눌러 '사용함'을 누릅니다.</p><p class="l">정류장 표지판을 꺼도 정류장을 지날 때 나는 통과음은 그대로 납니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>방향 변경</b>좌회전, 우회전, 직진, 유턴 가운데 맞는 것을 누릅니다. 같은 교차로의 다른 거리 안내도 함께 바뀝니다.<p class="l">지금 방향은 진하게 보입니다. 누르면 바로 저장되고 표지판의 화살표와 안내 문구가 함께 바뀝니다.</p><p class="l">200미터 앞 안내를 바꾸면 100미터 앞 안내도 같이 바뀌므로 하나씩 고칠 필요가 없습니다.</p><p class="l">교차로 표지판에서만 나옵니다. 정류장 표지판에는 방향이 없습니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>처음으로</b>처음 방향으로 되돌립니다.<p class="l">괄호 안이 처음 방향입니다. 검색한 노선은 자동으로 설치된 그대로, 받은 노선은 만든 사람이 보낸 그대로 돌아갑니다.</p><p class="l">직접 넣은 안내에는 이 단추 대신 '추가한 안내 삭제'가 나옵니다. 잘못 누르지 않도록 한 번 더 눌러야 삭제됩니다.</p><p class="l">되돌리는 것도 남은 횟수에서 셉니다.</p></div></div>
 <h2 id="f24">노선을 길게 누른 창</h2>
 <div class="box pic"><img src="img/24.webp" width="404" height="402" alt="노선을 길게 누른 창"></div>
-<div class="box n"><i>1</i><div><b>과속 카메라 넣기</b>그 자리에 과속 카메라를 넣습니다.</div></div>
-<div class="box n"><i>2</i><div><b>교차로 안내 넣기</b>빠진 교차로 안내를 넣습니다.</div></div>
+<div class="box n"><i>1</i><div><b>과속 카메라 넣기</b>그 자리에 과속 카메라를 넣습니다.<p class="l">누른 자리에 카메라를 세웁니다. 제한속도를 누르면 저장되고, 카메라 앞에서 말하는 안내도 함께 만들어집니다.</p><p class="l">노선이 그 자리를 여러 번 지나면 어느 쪽 길의 카메라인지 먼저 묻습니다. 정류장 이름을 보고 고릅니다.</p><p class="l">남은 횟수를 쓰지 않습니다. 바로 가까이에 이미 카메라가 있으면 넣지 않고 알려 줍니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>교차로 안내 넣기</b>빠진 교차로 안내를 넣습니다.<p class="l">앱이 찾지 못한 교차로나 갈림길에 안내를 새로 만듭니다. 교차로의 한가운데를 꾹 눌러야 거리가 맞습니다.</p><p class="l">그 자리에 이미 안내가 있으면 새로 만들지 않고 그 안내의 창이 열립니다.</p><p class="l">아래의 남은 횟수가 모자라면 눌리지 않습니다.</p></div></div>
 <h2 id="f25">교차로 안내 넣기</h2>
 <div class="box pic"><img src="img/25.webp" width="404" height="440" alt="교차로 안내 넣기"></div>
-<div class="box n"><i>1</i><div><b>방향 선택</b>그 자리에서 가는 방향을 누릅니다.</div></div>
-<div class="box n"><i>2</i><div><b>넣기</b>자동 설치에서 선택한 거리마다 안내가 들어갑니다.</div></div>
+<div class="box n"><i>1</i><div><b>방향 선택</b>그 자리에서 가는 방향을 누릅니다.<p class="l">좌회전, 우회전, 직진, 유턴 가운데 하나를 누릅니다. 지도의 모양이 아니라 버스가 실제로 가는 방향을 고릅니다.</p><p class="l">골라야 넣기가 눌립니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>넣기</b>자동 설치에서 선택한 거리마다 안내가 들어갑니다.<p class="l">자동 설치에서 200과 100을 골라 두었으면 200미터 앞과 100미터 앞에 하나씩, 두 개가 들어갑니다. 남은 횟수도 두 번 줄어듭니다.</p><p class="l">바로 앞에 다른 안내가 있어 자리가 없으면 넣지 않고 알려 줍니다.</p><p class="l">직접 넣은 안내는 자동 설치를 다시 해도 지워지지 않습니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d9-1">안내를 시작하기 전의 첫 화면이나 모의 주행을 일시정지한 때에만 됩니다. 그냥 누르지 말고 길게 누릅니다.</div>
-<div class="box d" id="d9-2">안내 하나를 바꿀 때마다 1번으로 셉니다. 되돌리는 것도 1번이고, 쓴 횟수는 다시 늘지 않습니다.</div>
-<div class="box d" id="d9-3">거리가 여러 개인 교차로는 그 수만큼 셉니다. 100미터와 300미터 앞 안내가 있으면 방향을 한 번 바꿀 때 2번으로 셉니다.</div>
-<div class="box d" id="d9-4">개인정보 수집·이용에 동의하고 사용자 정보가 있어야 쓸 수 있습니다.</div>
+<div class="box d" id="d9-1"><b>창을 여는 법</b><p class="l">안내를 끈 첫 화면에서 표지판을 손가락으로 꾹 누르고 있으면 창이 나옵니다. 살짝 누르면 나오지 않습니다.</p><p class="l">길 안내와 기록 중에는 나오지 않습니다. 모의 주행은 일시정지하면 됩니다.</p><p class="l">표지판이 작아 잡기 어려우면 두 손가락으로 지도를 크게 한 뒤 누릅니다.</p></div>
+<div class="box d" id="d9-2"><b>횟수를 세는 법</b><p class="l">되돌리는 것도 한 번이고, 쓴 횟수는 다시 늘지 않습니다.</p><p class="l">예를 들어 사용 안 함으로 껐다가 다시 켜면 두 번입니다. 모의 주행으로 들어 보고 꼭 필요한 것만 바꾸는 것이 좋습니다.</p></div>
+<div class="box d" id="d9-3"><b>거리가 여러 개인 교차로</b><p class="l">표지판 하나만 눌러도 같은 교차로의 안내가 모두 바뀝니다. 그래서 바뀐 안내의 수만큼 줄어듭니다.</p><p class="l">켜고 끄는 것은 누른 표지판 하나만 바뀌므로 한 번입니다.</p></div>
+<div class="box d" id="d9-4"><b>처음 누를 때 묻는 것</b><p class="l">동의, 전화 권한, 이름을 아직 하지 않았으면 차례로 묻습니다. 마치면 누르던 것이 이어서 됩니다. 한 번 해 두면 다시 묻지 않습니다.</p><p class="l">과속 카메라를 넣고 바꾸는 것은 동의하지 않아도 됩니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

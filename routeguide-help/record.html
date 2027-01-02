@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,19 +19,19 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>노선 기록</h1><div class="way">첫 화면 오른쪽 위 기록 단추</div></div>
 <h2 id="f30">기록 중</h2>
 <div class="box pic"><img src="img/30.webp" width="404" height="668" alt="기록 중"></div>
-<div class="box n"><i>1</i><div><b>기록 상태</b>기록 중인지, 기록점이 몇 개인지 보입니다.</div></div>
-<div class="box n"><i>2</i><div><b>일시정지</b>기록을 잠시 멈춥니다. 누르면 &#x27;재개&#x27;와 &#x27;기록 종료&#x27; 단추가 나오고, &#x27;재개&#x27;를 누르면 이어서 기록합니다.</div></div>
-<div class="box n"><i>3</i><div><b>기록 종료</b>일시정지를 누른 뒤에 나옵니다. 누르면 기록을 끝냅니다.</div></div>
-<div class="box n"><i>4</i><div><b>음성 메모</b>달리면서 남길 말을 녹음합니다.</div></div>
+<div class="box n"><i>1</i><div><b>기록 상태</b>기록 중인지, 기록점이 몇 개인지 보입니다.<p class="l">'기록 중'이면 달리는 길을 받아 적고 있는 것입니다. 달릴수록 숫자가 늘어납니다. 숫자가 늘지 않으면 GPS 신호를 받지 못하는 곳입니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>일시정지</b>기록을 잠시 멈춥니다. 누르면 &#x27;재개&#x27;와 &#x27;기록 종료&#x27; 단추가 나오고, &#x27;재개&#x27;를 누르면 이어서 기록합니다.<p class="l">쉬는 시간이나 노선이 아닌 길로 잠시 나갈 때 누릅니다. 멈춘 동안 움직인 길은 노선에 들어가지 않습니다.</p><p class="l">멈춘 자리와 다시 시작한 자리가 멀면 그 사이가 곧은 선으로 이어질 수 있습니다. 되도록 멈춘 자리에서 재개합니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>기록 종료</b>일시정지를 누른 뒤에 나옵니다. 누르면 기록을 끝냅니다.<p class="l">달리는 중에 잘못 눌러 끝나지 않도록 일시정지한 뒤에만 나옵니다.</p><p class="l">누른 뒤에는 오른쪽 위에 저장과 취소가 나옵니다. 저장을 눌러야 노선으로 남습니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>음성 메모</b>달리면서 남길 말을 녹음합니다.<p class="l">'여기서 1차로', '정류장 이름' 같은 것을 말로 남깁니다. 누르면 시작하고 다시 누르면 끝나며, 한 번에 60초까지 됩니다.</p><p class="l">녹음한 자리와 함께 저장되고, 이 노선을 요청으로 보내면 녹음도 함께 갑니다.</p></div></div>
 <h2 id="f31">기록을 끝낸 뒤</h2>
 <div class="box pic"><img src="img/31.webp" width="404" height="438" alt="기록을 끝낸 뒤"></div>
-<div class="box n"><i>1</i><div><b>저장</b>이름을 정해 새 노선으로 저장합니다.</div></div>
-<div class="box n"><i>2</i><div><b>취소</b>기록을 버립니다.</div></div>
+<div class="box n"><i>1</i><div><b>저장</b>이름을 정해 새 노선으로 저장합니다.<p class="l">이름을 묻는 창이 나옵니다. 비워 두면 미리 적혀 있는 이름으로 저장합니다.</p><p class="l">저장하면 저장된 노선 목록에 나오고 바로 길 안내에 쓸 수 있습니다.</p><p class="l">이어서 점 세 개 &gt; 안내 자동 설치를 누르면 교차로 안내를 넣을 수 있습니다. 정류장 자료는 없으므로 정류장 안내는 넣을 수 없습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>취소</b>기록을 버립니다.<p class="l">기록한 길과 음성 메모가 모두 지워지고 되살릴 수 없습니다. 연습으로 기록했거나 길을 잘못 들었을 때 누릅니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d11-1">검색되지 않는 길을 직접 달려 노선으로 만들 때 씁니다.</div>
-<div class="box d" id="d11-2">화면을 꺼도 기록은 이어집니다.</div>
+<div class="box d" id="d11-1"><b>기록해서 만든 노선</b><p class="l">회사 안의 길, 임시 노선, 경기도 밖의 노선처럼 검색되지 않는 길을 만들 때 씁니다. 기점에서 시작해 종점에서 끝내면 가장 좋습니다.</p><p class="l">기록한 노선의 모의 주행은 기록할 때의 속도 그대로 달립니다.</p><p class="l">정류장까지 넣고 싶으면 이 노선을 요청으로 보내 주십시오. 제작해서 보내 드립니다.</p></div>
+<div class="box d" id="d11-2"><b>기록하는 동안</b><p class="l">화면을 끄거나 다른 앱을 열어도 계속 기록합니다. 알림 줄에 기록점 수가 보입니다.</p><p class="l">기록을 시작하면 지도에 있던 노선은 치워집니다. 저장된 것은 그대로입니다.</p><p class="l">뒤로 가기를 누르면 기록을 끝낼지 먼저 묻습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

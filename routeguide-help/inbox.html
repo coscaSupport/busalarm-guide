@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,25 +19,25 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>내 요청과 도착한 노선</h1><div class="way">메뉴 &gt; 노선 제작 요청 &gt; 내 요청과 도착한 노선</div></div>
 <h2 id="f36">처리 중인 요청</h2>
 <div class="box pic"><img src="img/36.webp" width="404" height="552" alt="처리 중인 요청"></div>
-<div class="box n"><i>1</i><div><b>처리 중인 요청</b>보낸 요청과 보낸 때입니다.</div></div>
-<div class="box n"><i>2</i><div><b>요청 취소</b>보낸 요청을 취소합니다. 취소해도 한 번으로 셉니다.</div></div>
-<div class="box n"><i>3</i><div><b>다음 요청</b>다음에 요청할 수 있는 날짜입니다.</div></div>
-<div class="box n"><i>4</i><div><b>다시 확인</b>답이 왔는지 지금 확인합니다.</div></div>
+<div class="box n"><i>1</i><div><b>처리 중인 요청</b>보낸 요청과 보낸 때입니다.<p class="l">요청한 노선 이름과 보낸 날짜, 시각이 나옵니다. 이것이 보이면 잘 접수된 것이니 다시 보내지 않아도 됩니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>요청 취소</b>보낸 요청을 취소합니다. 취소해도 한 번으로 셉니다.<p class="l">정말 취소할지 한 번 더 묻습니다. 취소하면 보낸 내용은 바로 삭제되고, 파일은 휴지통에 들어가 30일 뒤에 없어집니다.</p><p class="l">내용을 조금 고치려고 취소해도 바로 다시 보낼 수는 없습니다. 아래 '다음 요청'에 나온 날부터 됩니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>다음 요청</b>다음에 요청할 수 있는 날짜입니다.<p class="l">'지금 가능'이면 바로 요청할 수 있습니다. 날짜가 나오면 그날부터 됩니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>다시 확인</b>답이 왔는지 지금 확인합니다.<p class="l">답이 오면 알림으로 알려 드리므로 자주 누를 필요는 없습니다. 알림이 꺼져 있거나 인터넷이 끊겼던 때에 눌러 봅니다.</p></div></div>
 <h2 id="f37">노선 도착</h2>
 <div class="box pic"><img src="img/37.webp" width="404" height="492" alt="노선 도착"></div>
-<div class="box n"><i>1</i><div><b>도착한 노선</b>제작을 마친 노선입니다.</div></div>
-<div class="box n"><i>2</i><div><b>받기</b>누르면 노선이 저장됩니다. 이름 뒤에 &#x27;(받음)&#x27;이 붙고, 있던 노선은 그대로 남습니다.</div></div>
+<div class="box n"><i>1</i><div><b>도착한 노선</b>제작을 마친 노선입니다.<p class="l">노선 이름과 함께 나옵니다. 받기를 누르기 전까지는 휴대폰에 저장되지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>받기</b>누르면 노선이 저장됩니다. 이름 뒤에 &#x27;(받음)&#x27;이 붙고, 있던 노선은 그대로 남습니다.<p class="l">누르면 파일을 받은 뒤 설치할지 묻습니다. '설치'를 누르면 저장된 노선에 들어갑니다.</p><p class="l">같은 이름의 노선이 있으면 '(받음 2)'처럼 번호가 붙습니다. 예전 노선이 필요 없으면 확인한 뒤 직접 삭제합니다.</p><p class="l">제작해 드린 노선에는 안내가 이미 들어 있습니다. 자동 설치를 하지 않고 바로 따라가기를 누르면 됩니다.</p></div></div>
 <h2 id="f38">사용자 정보</h2>
 <div class="box pic"><img src="img/38.webp" width="404" height="938" alt="사용자 정보"></div>
-<div class="box n"><i>1</i><div><b>이름</b>요청할 때 쓰는 이름입니다.</div></div>
-<div class="box n"><i>2</i><div><b>전화번호</b>누르면 이 휴대폰의 번호를 다시 확인합니다.</div></div>
-<div class="box n"><i>3</i><div><b>고유번호</b>이 휴대폰의 번호입니다. 누르면 복사됩니다.</div></div>
-<div class="box n"><i>4</i><div><b>고유번호 보내기</b>관리자가 이 휴대폰을 확인해야 할 때 보냅니다.</div></div>
+<div class="box n"><i>1</i><div><b>이름</b>요청할 때 쓰는 이름입니다.<p class="l">누르면 이름을 바꿀 수 있습니다. 누가 보낸 요청인지 알아보는 데 씁니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>전화번호</b>누르면 이 휴대폰의 번호를 다시 확인합니다.<p class="l">번호를 바꾼 유심을 끼웠을 때 누릅니다. 앱이 읽은 번호로 바뀌고, 읽지 못하면 번호를 고르는 창이 나옵니다.</p><p class="l">숫자를 직접 입력하지는 않습니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>고유번호</b>이 휴대폰의 번호입니다. 누르면 복사됩니다.<p class="l">제작한 노선은 이 번호에 맞춰 잠겨서 갑니다. 그래서 번호가 다르면 열리지 않습니다.</p><p class="l">노선을 다른 길로 받기로 했거나 문의할 때, 눌러서 복사한 뒤 붙여 넣어 알려 줍니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>고유번호 보내기</b>관리자가 이 휴대폰을 확인해야 할 때 보냅니다.<p class="l">누르면 이름, 전화번호, 고유번호가 한꺼번에 갑니다. 요청 횟수를 쓰지 않습니다.</p><p class="l">휴대폰을 바꾼 뒤 예전 노선의 백업을 열어야 할 때도 새 휴대폰에서 이것을 누릅니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d14-1">받은 노선은 이 휴대폰에서만 쓸 수 있습니다.</div>
-<div class="box d" id="d14-2">요청을 받지 못한 때에는 그 까닭이 이 창과 알림에 보입니다.</div>
+<div class="box d" id="d14-1"><b>받은 노선을 쓸 수 있는 곳</b><p class="l">받은 노선은 이 휴대폰에 맞춰 잠겨 있어 파일을 다른 사람에게 보내도 열리지 않습니다.</p><p class="l">휴대폰을 바꾸거나 초기화하면 다시 받아야 합니다. 새 휴대폰에서 고유번호 보내기를 누른 뒤 관리자에게 알려 주십시오.</p></div>
+<div class="box d" id="d14-2"><b>만들 수 없다는 답이 온 때</b><p class="l">'요청에 답이 왔습니다'와 함께 까닭이 나옵니다. 읽고 확인을 누르면 목록에서 사라집니다.</p><p class="l">까닭에 맞게 내용을 보완해 다음 요청 날짜에 다시 보냅니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

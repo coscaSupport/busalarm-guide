@@ -76,7 +76,7 @@ document.head.appendChild(css);
 function fold(pic) {
   var more = document.createElement('details');
   more.className = 'more';
-  more.innerHTML = '<summary class="box">번호 설명 모두 보기</summary>';
+  more.innerHTML = '<summary class="box">번호별 자세한 설명 모두 보기</summary>';
   while (pic.nextElementSibling && pic.nextElementSibling.classList.contains('n')) more.appendChild(pic.nextElementSibling);
   pic.after(more);
   var hint = document.createElement('div');
@@ -85,11 +85,15 @@ function fold(pic) {
   pic.before(hint);
 }
 
-// 번호가 [n]인 설명
+// 번호가 [n]인 짧은 설명. 자세한 글(.l)은 그림 아래에만 보인다.
 function textOf(wrap, n) {
   var rows = wrap.parentNode.nextElementSibling.querySelectorAll('.n');
   for (var i = 0; i < rows.length; i++)
-    if (rows[i].querySelector('i').textContent === n) return rows[i].querySelector('div').innerHTML;
+    if (rows[i].querySelector('i').textContent === n) {
+      var text = rows[i].querySelector('div').cloneNode(true);
+      text.querySelectorAll('.l').forEach(function (e) { e.remove(); });
+      return text.innerHTML;
+    }
   return '';
 }
 

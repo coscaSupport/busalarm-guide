@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,22 +19,23 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>알림과 공지</h1><div class="way">메뉴 &gt; 알림</div></div>
 <h2 id="f39">첫 화면의 알림 배너</h2>
 <div class="box pic"><img src="img/39.webp" width="404" height="548" alt="첫 화면의 알림 배너"></div>
-<div class="box n"><i>1</i><div><b>빨간 알림 배너</b>알림이나 배터리 설정이 필요할 때 보입니다. 누르면 권한 설정이 열립니다.</div></div>
-<div class="box n"><i>2</i><div><b>파란 알림 배너</b>새 알림입니다. 누르면 그 내용이 열립니다.</div></div>
-<div class="box n"><i>3</i><div><b>닫기</b>알림 배너만 닫습니다. 내용은 메뉴의 알림에 남습니다.</div></div>
+<div class="box n"><i>1</i><div><b>빨간 알림 배너</b>알림이나 배터리 설정이 필요할 때 보입니다. 누르면 권한 설정이 열립니다.<p class="l">알림이 꺼져 있으면 노선이 도착해도 모르고, 배터리 절약이 켜져 있으면 화면을 껐을 때 안내가 끊길 수 있어 알려 줍니다.</p><p class="l">두 가지를 모두 켜면 더는 나오지 않습니다. 닫기를 누르면 앱을 다시 켤 때까지 보이지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>파란 알림 배너</b>새 알림입니다. 누르면 그 내용이 열립니다.<p class="l">왼쪽 숫자는 보지 않은 알림의 수입니다. 하나면 바로 그 내용이, 여럿이면 알림 목록이 열립니다.</p><p class="l">새 버전 알림이면 바뀐 내용이 여섯 줄까지 보이고, 누르면 스토어가 열립니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>닫기</b>알림 배너만 닫습니다. 내용은 메뉴의 알림에 남습니다.<p class="l">닫아도 읽은 것으로 치지 않습니다. 메뉴 단추의 빨간 숫자는 그대로 남아 나중에 볼 수 있습니다.</p></div></div>
 <h2 id="f40">알림 창</h2>
 <div class="box pic"><img src="img/40.webp" width="404" height="490" alt="알림 창"></div>
-<div class="box n"><i>1</i><div><b>공지</b>모든 사용자에게 알리는 소식을 모아 봅니다.</div></div>
-<div class="box n"><i>2</i><div><b>알림 목록</b>노선 도착, 요청 답, 새 버전을 봅니다. 누르면 그 화면이 열립니다.</div></div>
-<div class="box n"><i>3</i><div><b>모두 읽음</b>안 본 표시를 한꺼번에 없앱니다.</div></div>
+<div class="box n"><i>1</i><div><b>공지</b>모든 사용자에게 알리는 소식을 모아 봅니다.<p class="l">누르면 날짜가 적힌 공지 목록이 열립니다. 창을 닫아 버린 공지나 지난 공지도 여기에서 다시 볼 수 있습니다.</p><p class="l">인터넷이 있어야 나옵니다. 불러오지 못하면 '다시 받기'를 누릅니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>알림 목록</b>노선 도착, 요청 답, 새 버전을 봅니다. 누르면 그 화면이 열립니다.<p class="l">빨간 점이 있고 굵은 글씨면 아직 보지 않은 것입니다. 나만 받는 소식이 이곳에 모입니다.</p><p class="l">노선 도착을 누르면 받는 창이, 새 버전을 누르면 스토어가 열립니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>모두 읽음</b>안 본 표시를 한꺼번에 없앱니다.<p class="l">알림을 지우는 것이 아니라 빨간 점과 메뉴의 빨간 숫자만 없앱니다. 모두 본 것이면 눌리지 않습니다.</p></div></div>
 <h2 id="f41">공지가 뜬 창</h2>
 <div class="box pic"><img src="img/41.webp" width="404" height="479" alt="공지가 뜬 창"></div>
-<div class="box n"><i>1</i><div><b>공지 내용</b>노선 변경, 정류장 이전, 업데이트 소식입니다.</div></div>
-<div class="box n"><i>2</i><div><b>다시 보지 않기</b>체크하고 확인하면 같은 공지가 다시 뜨지 않습니다.</div></div>
+<div class="box n"><i>1</i><div><b>공지 내용</b>노선 변경이나 정류장 이전처럼 모두에게 알리는 소식입니다.<p class="l">앱을 켤 때, 또는 10분 넘게 다른 앱을 쓰다가 돌아왔을 때 새 공지가 있으면 나옵니다.</p><p class="l">노선이나 정류장이 바뀌었다는 소식이면 내가 쓰는 노선도 확인합니다. 저장된 노선은 저절로 바뀌지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>다시 보지 않기</b>체크하고 확인하면 같은 공지가 다시 뜨지 않습니다.<p class="l">체크하지 않고 확인을 누르면 창만 닫히고 다음에 앱을 켤 때 다시 나옵니다. 꼭 기억해 둘 소식이면 체크하지 않고 둡니다.</p><p class="l">체크해도 새로운 공지는 나옵니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d15-1">안내, 모의 주행, 기록 중에는 알림 배너와 공지를 띄우지 않고 끝난 뒤에 보입니다.</div>
+<div class="box d" id="d15-1"><b>운전 중의 알림</b><p class="l">길 안내, 모의 주행, 기록을 하는 동안에는 알림 띠와 공지 창이 화면을 가리지 않도록 띄우지 않습니다. 끝낸 뒤에 나옵니다.</p></div>
+<div class="box d" id="d15-2"><b>알림이 오지 않을 때</b><p class="l">메뉴 &gt; 설정 &gt; 권한 설정에서 알림이 '켜짐'인지 봅니다. 삼성 휴대폰은 잠자는 앱 목록에서도 뺍니다.</p><p class="l">개인정보 수집·이용에 동의하지 않으면 노선 도착과 요청 답은 오지 않습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

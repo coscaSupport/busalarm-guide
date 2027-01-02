@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,19 +19,19 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>권한 설정</h1><div class="way">메뉴 &gt; 설정 &gt; 권한 설정</div></div>
 <h2 id="f48">권한 설정</h2>
 <div class="box pic"><img src="img/48.webp" width="404" height="1021" alt="권한 설정"></div>
-<div class="box n"><i>1</i><div><b>위치</b>길 안내와 노선 기록에 꼭 필요합니다.</div></div>
-<div class="box n"><i>2</i><div><b>알림</b>노선 도착과 요청 답을 알려 줍니다.</div></div>
-<div class="box n"><i>3</i><div><b>배터리 절약 제외</b>꺼져 있으면 화면이 꺼졌을 때 안내가 끊길 수 있습니다.</div></div>
-<div class="box n"><i>4</i><div><b>잠자는 앱</b>삼성 휴대폰에서 앱이 잠들지 않게 합니다.</div></div>
-<div class="box n"><i>5</i><div><b>설정 열기</b>휴대폰의 해당 설정 화면을 엽니다.</div></div>
+<div class="box n"><i>1</i><div><b>위치</b>길 안내와 노선 기록에 꼭 필요합니다.<p class="l">꺼져 있으면 지도에 내 자리가 나오지 않고 길 안내와 기록을 시작할 수 없습니다.</p><p class="l">설정 열기 &gt; 권한 &gt; 위치를 차례로 누르고 '앱 사용 중에만 허용'을 고릅니다. 그 아래 '정확한 위치 사용'도 켜져 있어야 합니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>알림</b>노선 도착과 요청 답을 알려 줍니다.<p class="l">끄면 노선이 도착하거나 요청에 답이 와도 휴대폰에 알려 주지 못합니다. 앱을 열면 메뉴의 알림에서 볼 수는 있습니다.</p><p class="l">길 안내 중이라는 표시도 이 알림으로 나옵니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>배터리 절약 제외</b>꺼져 있으면 화면이 꺼졌을 때 안내가 끊길 수 있습니다.<p class="l">휴대폰은 배터리를 아끼려고 화면이 꺼진 앱을 멈추기도 합니다. 이것을 켜짐으로 해 두면 이 앱은 멈추지 않습니다.</p><p class="l">화면을 끄고 운행하신다면 꼭 켜 둡니다. 켜는 방법은 아래 '배터리 설정' 그림에 있습니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>잠자는 앱</b>삼성 휴대폰에서 앱이 잠들지 않게 합니다.<p class="l">삼성 휴대폰에만 있는 기능입니다. 며칠 쓰지 않은 앱을 재워서 알림이 오지 않게 됩니다.</p><p class="l">설정 열기 &gt; 백그라운드 사용 제한 &gt; 잠자는 앱으로 들어가 이 앱이 있으면 뺍니다. 없으면 그대로 두면 됩니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>설정 열기</b>휴대폰의 해당 설정 화면을 엽니다.<p class="l">항목마다 하나씩 있고, 누르면 그 항목에 맞는 휴대폰 설정이 열립니다. 바꾼 뒤 뒤로 가기로 돌아오면 켜짐과 꺼짐이 바로 바뀝니다.</p><p class="l">휴대폰 회사마다 화면의 글자가 조금 다를 수 있습니다.</p></div></div>
 <h2 id="f49">배터리 설정</h2>
 <div class="box pic"><img src="img/49.webp" width="404" height="520" alt="배터리 설정"></div>
-<div class="box n"><i>1</i><div><b>전체 보기</b>목록을 &#x27;전체&#x27;로 바꿉니다.</div></div>
-<div class="box n"><i>2</i><div><b>버스 내비게이션</b>앱을 찾아 배터리 최적화에서 제외합니다.</div></div>
+<div class="box n"><i>1</i><div><b>전체 보기</b>목록을 &#x27;전체&#x27;로 바꿉니다.<p class="l">처음에는 '최적화하지 않은 앱'만 보여서 이 앱이 나오지 않습니다. 위쪽의 그 글자를 누르고 '전체'를 고르면 모든 앱이 나옵니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>버스 내비게이션</b>앱을 찾아 배터리 최적화에서 제외합니다.<p class="l">가나다 차례라 'ㅂ' 쪽에 있습니다. 삼성 휴대폰은 오른쪽 단추를 끄면 되고, 다른 휴대폰은 앱을 누른 뒤 '최적화하지 않음'을 고릅니다.</p><p class="l">앱으로 돌아와 '켜짐'으로 바뀌었으면 잘 된 것입니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d19-1">전화 권한은 노선 제작 요청과 안내 수정에, 마이크는 음성 메모에, 음악 및 오디오는 백업 복원에 쓰입니다. 그 기능을 누를 때 묻습니다.</div>
+<div class="box d" id="d19-1"><b>그 밖의 권한</b><p class="l">전화: 노선 제작 요청과 안내 수정을 할 때 이 휴대폰의 번호를 확인합니다. 전화를 걸거나 통화 내용을 듣지 않습니다.</p><p class="l">마이크: 음성 메모를 녹음할 때만 씁니다.</p><p class="l">음악 및 오디오: 백업한 노선과 녹음을 되살릴 때 씁니다.</p><p class="l">모두 그 기능을 누를 때 물으므로 미리 허용하지 않아도 됩니다. '허용 안함'을 여러 번 눌러 더는 묻지 않으면, 그 기능을 누를 때 나오는 창에서 휴대폰의 앱 설정을 열어 켭니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

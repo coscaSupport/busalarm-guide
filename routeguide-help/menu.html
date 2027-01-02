@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,44 +19,44 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>메뉴</h1><div class="way">첫 화면 왼쪽 아래 메뉴 단추</div></div>
 <h2 id="f6">메뉴 전체</h2>
 <div class="box pic"><img src="img/06.webp" width="404" height="608" alt="메뉴 전체"></div>
-<div class="box n"><i>1</i><div><b>버전</b>지금 설치된 앱의 버전입니다.</div></div>
-<div class="box n"><i>2</i><div><b>저장된 노선</b>누르면 &#x27;모두 보기&#x27;와 즐겨찾기한 노선이 펼쳐집니다.</div></div>
-<div class="box n"><i>3</i><div><b>알림</b>노선 도착과 요청에 대한 답을 봅니다.</div></div>
-<div class="box n"><i>4</i><div><b>노선 관리</b>공식 노선 검색, 노선 파일 불러오기, 지도 비우기가 있습니다.</div></div>
-<div class="box n"><i>5</i><div><b>노선 제작 요청</b>새 노선 제작을 요청하고 도착한 노선을 받습니다.</div></div>
-<div class="box n"><i>6</i><div><b>백업</b>노선을 백업하고 복원합니다.</div></div>
-<div class="box n"><i>7</i><div><b>설정</b>소리, 과속 카메라, 화면 배치, 권한을 정합니다.</div></div>
-<div class="box n"><i>8</i><div><b>앱 정보</b>앱 소개, 업데이트, 데이터 사용량, 약관을 봅니다.</div></div>
-<div class="box n"><i>9</i><div><b>도움말</b>누르면 메뉴마다 오른쪽에 물음표가 나옵니다. 궁금한 메뉴의 물음표를 누르면 그 도움말이 바로 열립니다.</div></div>
+<div class="box n"><i>1</i><div><b>버전</b>지금 설치된 앱의 버전입니다.<p class="l">앞의 숫자가 버전이고 뒤는 이 앱이 만들어진 날짜와 시각입니다. 문의할 때 이 숫자를 알려 주시면 빨리 확인할 수 있습니다.</p><p class="l">새 버전이 나오면 첫 화면에 파란 알림이 뜹니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>저장된 노선</b>누르면 &#x27;모두 보기&#x27;와 즐겨찾기한 노선이 펼쳐집니다.<p class="l">가장 자주 쓰는 줄이라 맨 위에 있습니다. 별표를 눌러 둔 노선은 이곳에서 한 번만 눌러 지도에 불러옵니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>알림</b>노선 도착과 요청에 대한 답을 봅니다.<p class="l">도착한 노선, 요청에 대한 답, 새 버전 소식이 날짜와 함께 모여 있습니다. 오른쪽의 빨간 숫자는 아직 보지 않은 알림의 수입니다.</p><p class="l">알림 창 오른쪽 위의 '공지'를 누르면 모든 사용자에게 알린 소식을 볼 수 있습니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>노선 관리</b>공식 노선 검색, 노선 파일 불러오기, 지도 비우기가 있습니다.<p class="l">노선을 새로 들여오거나 지도에서 치우는 일을 모았습니다. 누르면 세 줄이 펼쳐집니다.</p><p class="l">이미 저장한 노선을 열거나 삭제하는 일은 여기가 아니라 '저장된 노선'에서 합니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>노선 제작 요청</b>새 노선 제작을 요청하고 도착한 노선을 받습니다.<p class="l">검색되지 않는 노선을 만들어 달라고 보내는 곳입니다. 보낸 요청이 어떻게 되었는지도 이 안의 '내 요청과 도착한 노선'에서 봅니다.</p><p class="l">이름, 전화번호, 고유번호가 들어 있는 사용자 정보도 여기에 있습니다.</p></div></div>
+<div class="box n"><i>6</i><div><b>백업</b>노선을 백업하고 복원합니다.<p class="l">휴대폰을 바꾸거나 앱을 지우기 전에, 또는 잘못 삭제한 노선을 되살릴 때 씁니다. 마지막으로 백업한 때도 이 안에 나옵니다.</p></div></div>
+<div class="box n"><i>7</i><div><b>설정</b>소리, 과속 카메라, 화면 배치, 권한을 정합니다.<p class="l">소리 크기, 정류장 통과음, 과속 카메라, 위치 표시, 화면 배치, 권한이 들어 있습니다. 바꾼 값은 앱을 꺼도 남습니다.</p></div></div>
+<div class="box n"><i>8</i><div><b>앱 정보</b>앱 소개, 업데이트, 데이터 사용량, 약관을 봅니다.<p class="l">업데이트를 확인하고 업데이트 내역을 보는 곳입니다. 인터넷 사용량, 이용약관, 개인정보처리방침도 여기에 있습니다.</p></div></div>
+<div class="box n"><i>9</i><div><b>도움말</b>누르면 메뉴마다 오른쪽에 물음표가 나옵니다. 궁금한 메뉴의 물음표를 누르면 그 도움말이 바로 열립니다.<p class="l">물음표가 켜진 동안에도 메뉴는 평소처럼 열립니다. 줄 오른쪽의 물음표를 눌렀을 때만 도움말이 열립니다.</p><p class="l">도움말을 보고 돌아오거나 메뉴를 닫으면 줄마다 나온 물음표는 저절로 사라집니다.</p></div></div>
 <h2 id="f7">저장된 노선 펼치기</h2>
 <div class="box pic"><img src="img/07.webp" width="404" height="748" alt="저장된 노선 펼치기"></div>
-<div class="box n"><i>1</i><div><b>모두 보기</b>저장된 노선을 모두 보는 창이 열립니다.</div></div>
-<div class="box n"><i>2</i><div><b>즐겨찾기 노선</b>별표를 누른 노선입니다. 누르면 바로 지도에 열립니다.</div></div>
+<div class="box n"><i>1</i><div><b>모두 보기</b>저장된 노선을 모두 보는 창이 열립니다.<p class="l">이름으로 찾기, 이름 변경, 안내 자동 설치, 백업, 삭제, 별표 누르기는 모두 이 창에서 합니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>즐겨찾기 노선</b>별표를 누른 노선입니다. 누르면 바로 지도에 열립니다.<p class="l">이름 차례로 나옵니다. 누르면 메뉴가 닫히고 그 노선이 지도에 열립니다.</p><p class="l">여기에 넣거나 빼려면 '모두 보기'에서 노선 오른쪽의 별을 누릅니다.</p></div></div>
 <h2 id="f54">노선 관리 펼치기</h2>
 <div class="box pic"><img src="img/54.webp" width="404" height="778" alt="노선 관리 펼치기"></div>
-<div class="box n"><i>1</i><div><b>공식 노선 검색</b>번호나 정류소 이름으로 노선을 찾아 저장합니다.</div></div>
-<div class="box n"><i>2</i><div><b>노선 파일 불러오기</b>받은 노선 파일을 열어 저장합니다.</div></div>
-<div class="box n"><i>3</i><div><b>지도 비우기</b>지도에서 노선을 치웁니다. 저장된 노선은 그대로입니다.</div></div>
+<div class="box n"><i>1</i><div><b>공식 노선 검색</b>번호나 정류소 이름으로 노선을 찾아 저장합니다.<p class="l">경기도 버스 노선을 공공데이터에서 찾습니다. 저장하면 노선의 길과 정류장이 함께 들어오고, 안내 자동 설치 창이 이어서 열립니다.</p><p class="l">찾고 저장할 수 있는 수가 날마다 정해져 있습니다. 남은 수는 검색 창 위쪽에 나옵니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>노선 파일 불러오기</b>받은 노선 파일을 열어 저장합니다.<p class="l">카카오톡이나 전자우편으로 받은 노선 파일을 휴대폰에서 골라 엽니다. 받은 파일을 바로 눌러 '버스 내비게이션'으로 열어도 됩니다.</p><p class="l">노선 파일은 고유번호를 보낸 그 휴대폰에서만 열립니다. '이 휴대폰용 파일이 아닙니다'라고 나오면 사용자 정보의 고유번호를 확인해 다시 요청합니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>지도 비우기</b>지도에서 노선을 치웁니다. 저장된 노선은 그대로입니다.<p class="l">노선 선과 표지판이 사라지고 빈 지도만 남습니다. 지도만 보고 싶거나 다른 노선을 새로 고르기 전에 씁니다.</p><p class="l">다시 보려면 '저장된 노선'에서 그 노선을 누릅니다. 길 안내 중에는 누를 수 없습니다.</p></div></div>
 <h2 id="f53">설정 펼치기</h2>
 <div class="box pic"><img src="img/53.webp" width="404" height="908" alt="설정 펼치기"></div>
-<div class="box n"><i>1</i><div><b>소리 크기</b>알림음과 목소리의 크기를 정합니다.</div></div>
-<div class="box n"><i>2</i><div><b>통과음</b>정류장 통과음이 울리는 거리와 소리를 정합니다.</div></div>
-<div class="box n"><i>3</i><div><b>과속 카메라</b>카메라 표시, 경고음, 경고 거리와 속도를 정합니다.</div></div>
-<div class="box n"><i>4</i><div><b>위치 표시</b>달릴 때 내 위치 표시를 앞당깁니다.</div></div>
-<div class="box n"><i>5</i><div><b>화면 배치</b>지도 화면의 단추 자리를 옮깁니다.</div></div>
-<div class="box n"><i>6</i><div><b>권한 설정</b>위치, 알림, 배터리 설정을 확인합니다.</div></div>
+<div class="box n"><i>1</i><div><b>소리 크기</b>알림음과 목소리의 크기를 정합니다.<p class="l">정류장 통과음과 과속 카메라 소리는 '알림음', 말로 하는 안내는 '목소리'입니다. 둘을 따로 0에서 100까지 정하고, 창에서 바로 들어 볼 수 있습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>통과음</b>정류장 통과음이 울리는 거리와 소리를 정합니다.<p class="l">정류장을 지날 때 나는 짧은 소리입니다. 정류장 몇 미터 앞에서 낼지와 어떤 소리로 낼지를 정합니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>과속 카메라</b>카메라 표시, 경고음, 경고 거리와 속도를 정합니다.<p class="l">카메라를 지도에 보일지, 몇 미터 앞부터 알릴지, 제한속도를 얼마나 넘으면 울릴지를 정합니다. 접근음, 과속음, 지남음도 여기에서 바꿉니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>위치 표시</b>달릴 때 내 위치 표시를 앞당깁니다.<p class="l">달릴 때 내 위치 표시가 실제 차보다 뒤처져 보이면 맞추는 곳입니다. 화면에 보이는 표시만 바뀌고 안내가 나오는 자리는 바뀌지 않습니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>화면 배치</b>지도 화면의 단추 자리를 옮깁니다.<p class="l">지도 위 단추를 손이 잘 닿는 자리로 옮깁니다. 길 안내, 모의 주행, 기록 중에는 누를 수 없습니다.</p></div></div>
+<div class="box n"><i>6</i><div><b>권한 설정</b>위치, 알림, 배터리 설정을 확인합니다.<p class="l">화면을 꺼도 안내가 끊기지 않게 하는 휴대폰 설정을 확인합니다. 꺼져 있는 것은 여기에서 설정 화면으로 바로 갈 수 있습니다.</p></div></div>
 <h2 id="f52">메뉴에서 도움말 열기</h2>
 <div class="box pic"><img src="img/52.webp" width="404" height="908" alt="메뉴에서 도움말 열기"></div>
-<div class="box n"><i>1</i><div><b>도움말</b>누르면 메뉴마다 오른쪽에 물음표가 나옵니다. 다시 누르면 모두 사라집니다.</div></div>
-<div class="box n"><i>2</i><div><b>메뉴의 도움말</b>물음표를 누르면 그 메뉴의 도움말이 열립니다. 물음표가 아닌 자리를 누르면 평소처럼 메뉴가 열립니다.</div></div>
-<div class="box n"><i>3</i><div><b>묶음의 도움말</b>묶음에도 하나씩 있습니다. 묶음을 펼치면 안쪽 줄에도 나옵니다.</div></div>
+<div class="box n"><i>1</i><div><b>도움말</b>누르면 메뉴마다 오른쪽에 물음표가 나옵니다. 다시 누르면 모두 사라집니다.<p class="l">메뉴 맨 위의 큰 물음표입니다. 평소에는 이것 하나만 보이고, 누르면 줄마다 작은 물음표가 나옵니다.</p><p class="l">휴대폰의 뒤로 가기를 누르면 메뉴는 그대로 있고 작은 물음표만 사라집니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>메뉴의 도움말</b>물음표를 누르면 그 메뉴의 도움말이 열립니다. 물음표가 아닌 자리를 누르면 평소처럼 메뉴가 열립니다.<p class="l">도움말은 인터넷 창으로 열립니다. 인터넷이 연결되어 있어야 하고, 뒤로 가기를 누르면 앱으로 돌아옵니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>묶음의 도움말</b>묶음에도 하나씩 있습니다. 묶음을 펼치면 안쪽 줄에도 나옵니다.<p class="l">'노선 관리', '백업', '설정'처럼 접혀 있는 묶음의 물음표를 누르면 그 묶음 전체의 설명이 열립니다.</p><p class="l">안쪽 줄의 설명을 보려면 물음표가 아닌 묶음 이름을 눌러 펼친 뒤 그 줄의 물음표를 누릅니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d3-1">묶음을 펼치면 다른 묶음은 접힙니다. 메뉴에서 연 창을 닫으면 펼쳐 둔 메뉴로 돌아옵니다.</div>
-<div class="box d" id="d3-2">안내, 모의 주행, 기록 중에는 누를 수 없는 줄이 있습니다. 끝낸 뒤에 누르면 됩니다.</div>
-<div class="box d" id="d3-3">물음표는 도움말을 보고 나오거나 메뉴를 닫으면 사라집니다.</div>
-<div class="box d" id="d3-4">도움말이 있는 창은 제목 줄 오른쪽 끝에 물음표가 늘 있습니다. 누르면 그 창의 도움말이 열립니다.</div>
+<div class="box d" id="d3-1"><b>펼치고 접기</b><p class="l">묶음 하나를 펼치면 다른 묶음은 저절로 접힙니다. 펼친 묶음은 파란색, 나머지는 흰색으로 보입니다.</p><p class="l">메뉴에서 연 창을 닫으면 펼쳐 둔 메뉴가 그대로 다시 나옵니다. 앱을 켜 둔 동안은 메뉴를 닫았다 열어도 펼친 자리를 기억합니다.</p></div>
+<div class="box d" id="d3-2"><b>흐리게 보이는 줄</b><p class="l">글자가 흐린 줄은 지금 누를 수 없는 줄입니다. 길 안내, 모의 주행, 기록, 백업 같은 일을 끝내면 다시 진해집니다.</p></div>
+<div class="box d" id="d3-3"><b>물음표가 사라졌을 때</b><p class="l">메뉴를 다시 열고 맨 위 큰 물음표를 누르면 다시 나옵니다.</p></div>
+<div class="box d" id="d3-4"><b>창에 있는 물음표</b><p class="l">창의 물음표는 켜고 끄지 않아도 늘 보입니다. 창에서 모르는 것이 있으면 제목 줄 오른쪽 끝의 물음표를 누릅니다.</p><p class="l">삭제할지 묻는 창처럼 짧은 물음만 있는 창과, 저절로 저장되는 카메라 기록 창에는 물음표가 없습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

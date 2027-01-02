@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,26 +19,26 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>저장된 노선</h1><div class="way">메뉴 &gt; 저장된 노선 &gt; 모두 보기</div></div>
 <h2 id="f15">노선 목록</h2>
 <div class="box pic"><img src="img/15.webp" width="404" height="808" alt="노선 목록"></div>
-<div class="box n"><i>1</i><div><b>노선 이름 찾기</b>이름 일부만 입력해도 찾습니다.</div></div>
-<div class="box n"><i>2</i><div><b>불러온 노선</b>바탕색이 진한 것이 지금 지도에 있는 노선입니다.</div></div>
-<div class="box n"><i>3</i><div><b>노선 열기</b>노선 이름을 누르면 지도에 불러옵니다.</div></div>
-<div class="box n"><i>4</i><div><b>남은 횟수</b>이 노선에서 안내를 켜고 끄기, 넣기, 수정할 수 있는 남은 횟수입니다. 다 쓴 것은 빨갛게 보입니다.</div></div>
-<div class="box n"><i>5</i><div><b>확인되지 않음</b>안내를 자동으로 설치한 노선에 보입니다.</div></div>
-<div class="box n"><i>6</i><div><b>즐겨찾기</b>별을 누르면 메뉴에서 바로 열 수 있습니다.</div></div>
-<div class="box n"><i>7</i><div><b>노선 옵션</b>점 세 개를 누르면 이름 변경, 백업, 삭제 등이 나옵니다. 지금 불러온 노선에서만 눌립니다.</div></div>
+<div class="box n"><i>1</i><div><b>노선 이름 찾기</b>이름 일부만 입력해도 찾습니다.<p class="l">'51'만 입력해도 이름에 51이 들어간 노선이 모두 남습니다. 지우면 다시 전체가 나옵니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>불러온 노선</b>바탕색이 진한 것이 지금 지도에 있는 노선입니다.<p class="l">점 세 개는 이렇게 진하게 보이는 노선에서만 눌립니다. 다른 노선을 고치려면 그 노선의 이름을 먼저 누릅니다.</p><p class="l">앱을 다시 켜면 마지막으로 불러온 노선이 열립니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>노선 열기</b>노선 이름을 누르면 지도에 불러옵니다.<p class="l">누르면 창이 닫히고 그 노선의 선과 표지판이 지도에 나옵니다. 이름 아래의 포인트는 노선을 이루는 점의 수, 거리는 노선 전체 길이입니다.</p><p class="l">먼저 불러온 노선은 지도에서 치워지지만 저장된 것은 그대로입니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>남은 횟수</b>이 노선에서 안내를 켜고 끄기, 넣기, 수정할 수 있는 남은 횟수입니다. 다 쓴 것은 빨갛게 보입니다.<p class="l">켜고 끄기, 넣기, 수정을 따로 셉니다. 노선마다 따로 정해져 있어 한 노선에서 다 써도 다른 노선에는 영향이 없습니다.</p><p class="l">되돌리는 것도 한 번으로 세고, 한번 쓴 횟수는 다시 늘지 않습니다.</p><p class="l">과속 카메라를 넣거나 바꾸는 것은 이 횟수를 쓰지 않습니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>확인되지 않음</b>안내를 자동으로 설치한 노선에 보입니다.<p class="l">앱이 자동으로 넣은 안내가 있다는 표시입니다. 잘못된 것이 아니라, 사람이 확인하지 않았으니 모의 주행으로 한 번 들어 보라는 뜻입니다.</p><p class="l">제작해 드린 노선과 안내를 설치하지 않은 노선에는 보이지 않습니다.</p></div></div>
+<div class="box n"><i>6</i><div><b>즐겨찾기</b>별을 누르면 메뉴에서 바로 열 수 있습니다.<p class="l">노란 별이면 즐겨찾기한 노선입니다. 메뉴의 '저장된 노선'을 펼치면 그 안에 이름이 나와 창을 열지 않고도 바로 불러옵니다.</p><p class="l">다시 누르면 즐겨찾기에서 빠집니다. 노선은 지워지지 않습니다.</p></div></div>
+<div class="box n"><i>7</i><div><b>노선 옵션</b>점 세 개를 누르면 이름 변경, 백업, 삭제 등이 나옵니다. 지금 불러온 노선에서만 눌립니다.<p class="l">이름 변경, 안내 자동 설치, 이 노선 요청, 노선 백업, 삭제가 나옵니다.</p><p class="l">흐리게 보이면 아직 불러오지 않은 노선입니다. 이름을 눌러 지도에 불러온 뒤 이 창을 다시 열면 눌립니다.</p></div></div>
 <h2 id="f16">노선 옵션</h2>
 <div class="box pic"><img src="img/16.webp" width="404" height="602" alt="노선 옵션"></div>
-<div class="box n"><i>1</i><div><b>이름 변경</b>노선 이름을 바꿉니다.</div></div>
-<div class="box n"><i>2</i><div><b>안내 자동 설치</b>정류장과 교차로 안내를 넣습니다. 받은 노선에는 나오지 않습니다.</div></div>
-<div class="box n"><i>3</i><div><b>이 노선 요청</b>틀린 곳을 지도에 표시해 보냅니다.</div></div>
-<div class="box n"><i>4</i><div><b>노선 백업</b>이 노선만 백업합니다.</div></div>
-<div class="box n"><i>5</i><div><b>삭제</b>앱에서 노선을 삭제합니다. 백업 파일은 남습니다.</div></div>
+<div class="box n"><i>1</i><div><b>이름 변경</b>노선 이름을 바꿉니다.<p class="l">'5100 아침'처럼 알아보기 쉬운 이름으로 바꿉니다. 지도 위 상태창과 즐겨찾기에도 바꾼 이름이 나옵니다.</p><p class="l">안내와 정류장은 바뀌지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>안내 자동 설치</b>정류장과 교차로 안내를 넣습니다. 받은 노선에는 나오지 않습니다.<p class="l">정류장과 교차로 앞에서 말하는 안내를 한꺼번에 넣거나, 거리를 바꾸거나, 모두 삭제하는 창이 열립니다.</p><p class="l">길 안내 중에는 눌리지 않습니다. 안내를 끝낸 뒤에 누릅니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>이 노선 요청</b>틀린 곳을 지도에 표시해 보냅니다.<p class="l">지도에 번호를 찍고 '여기는 직진입니다'처럼 설명을 달아 보내면, 확인하고 고친 노선을 만들어 보내 드립니다.</p><p class="l">직접 고치기 어려운 길 모양이나 정류장 자리도 알릴 수 있습니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>노선 백업</b>이 노선만 백업합니다.<p class="l">노선, 안내, 정류장을 통째로 저장합니다. 안내를 많이 고치기 전에 해 두면 마음에 들지 않을 때 되돌릴 수 있습니다.</p><p class="l">설명을 적을 수 있습니다. '직진 안내 끄기 전'처럼 적어 두면 복원할 때 알아보기 쉽습니다.</p><p class="l">되돌릴 때는 메뉴 &gt; 백업 &gt; 백업한 노선 복원을 누릅니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>삭제</b>앱에서 노선을 삭제합니다. 백업 파일은 남습니다.<p class="l">정말 삭제할지 한 번 더 묻습니다. 삭제하면 그 노선의 안내와 정류장도 함께 사라집니다.</p><p class="l">백업 파일은 지우지 않으므로 실수로 삭제했어도 '백업한 노선 복원'에서 되살릴 수 있습니다.</p><p class="l">검색해서 저장한 노선을 삭제하면 저장해 둘 수 있는 자리가 하나 생깁니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d6-1">점 세 개가 눌리지 않으면 그 노선을 먼저 눌러 지도에 불러온 뒤 다시 엽니다.</div>
-<div class="box d" id="d6-2">노선 파일을 받았으면 메뉴 &gt; 노선 관리 &gt; 노선 파일 불러오기에서 엽니다.</div>
-<div class="box d" id="d6-3">지도에서 노선을 치우려면 메뉴 &gt; 노선 관리 &gt; 지도 비우기를 누릅니다. 저장된 노선은 그대로입니다.</div>
+<div class="box d" id="d6-1"><b>점 세 개가 눌리지 않을 때</b><p class="l">엉뚱한 노선을 고치거나 삭제하지 않도록, 지도에 보이는 노선에서만 눌리게 해 두었습니다.</p><p class="l">노선 이름을 누르면 지도에 불러오면서 창이 닫힙니다. 메뉴 &gt; 저장된 노선 &gt; 모두 보기를 다시 열고 누르면 됩니다.</p></div>
+<div class="box d" id="d6-2"><b>노선 파일 열기</b><p class="l">카카오톡이나 전자우편으로 노선 파일을 받았으면 메뉴 &gt; 노선 관리 &gt; 노선 파일 불러오기를 누르고 그 파일을 고릅니다. 받은 파일을 눌러 '버스 내비게이션'으로 열어도 됩니다.</p><p class="l">노선 이름을 확인하고 '설치'를 누르면 저장됩니다. 이름 뒤에 '(받음)'이 붙고, 같은 이름의 노선이 있어도 덮어쓰지 않습니다.</p><p class="l">'파일이 손상되었습니다'라고 나오면 파일을 다시 받아 엽니다. '이 휴대폰용 파일이 아닙니다'라고 나오면 고유번호가 다른 것이므로 다시 요청해야 합니다.</p></div>
+<div class="box d" id="d6-3"><b>지도에서 노선 치우기</b><p class="l">메뉴 &gt; 노선 관리 &gt; 지도 비우기를 누르면 노선 선과 표지판만 사라집니다. 삭제와 달리 저장된 노선, 안내, 백업이 모두 남습니다.</p><p class="l">다시 보려면 저장된 노선에서 이름을 누릅니다. 길 안내 중에는 누를 수 없습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

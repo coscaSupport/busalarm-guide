@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,19 +19,19 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>화면 맞추기</h1><div class="way">메뉴 &gt; 설정</div></div>
 <h2 id="f46">화면 배치</h2>
 <div class="box pic"><img src="img/46.webp" width="404" height="668" alt="화면 배치"></div>
-<div class="box n"><i>1</i><div><b>단추 옮기기</b>단추를 끌어서 원하는 자리에 놓습니다.</div></div>
-<div class="box n"><i>2</i><div><b>하나만 되돌리기</b>단추를 길게 누르면 그것만 기본 자리로 돌아갑니다.</div></div>
-<div class="box n"><i>3</i><div><b>기본 배치</b>모든 단추를 처음 자리로 되돌립니다.</div></div>
-<div class="box n"><i>4</i><div><b>저장</b>저장을 눌러야 바뀐 자리가 남습니다.</div></div>
+<div class="box n"><i>1</i><div><b>단추 옮기기</b>단추를 끌어서 원하는 자리에 놓습니다.<p class="l">손가락을 단추에 대고 바로 끌면 따라옵니다. 놓은 자리가 다른 단추와 겹치면 가까운 빈자리로 옮겨집니다.</p><p class="l">평소에는 보이지 않는 제한속도 표지, 방향 표지판, 정류장 표지판, 음성 메모, 카메라 기록 단추도 견본으로 나와 미리 자리를 정할 수 있습니다.</p><p class="l">세로로 들었을 때와 가로로 눕혔을 때의 자리를 따로 기억합니다. 가로로도 쓰면 휴대폰을 눕혀 한 번 더 맞춥니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>하나만 되돌리기</b>단추를 길게 누르면 그것만 기본 자리로 돌아갑니다.<p class="l">끌지 말고 그 자리에서 꾹 누릅니다. 다른 단추의 자리는 바뀌지 않습니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>기본 배치</b>모든 단추를 처음 자리로 되돌립니다.<p class="l">지금 보고 있는 방향의 화면만 되돌립니다. 세로에서 눌렀으면 가로의 자리는 그대로입니다.</p><p class="l">되돌린 것도 저장을 눌러야 정해집니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>저장</b>저장을 눌러야 바뀐 자리가 남습니다.<p class="l">취소나 뒤로 가기를 누르면 옮긴 것이 모두 없던 일이 됩니다.</p></div></div>
 <h2 id="f47">위치 표시 맞추기</h2>
 <div class="box pic"><img src="img/47.webp" width="404" height="438" alt="위치 표시 맞추기"></div>
-<div class="box n"><i>1</i><div><b>앞당김 시간</b>달릴 때 내 위치 표시가 실제보다 뒤처지면 늘리고, 앞서 가면 줄입니다.</div></div>
+<div class="box n"><i>1</i><div><b>앞당김 시간</b>달릴 때 내 위치 표시가 실제보다 뒤처지면 늘리고, 앞서 가면 줄입니다.<p class="l">처음 값은 1초이고 0에서 2초까지 0.1초씩 바뀝니다. 0이면 앞당기지 않습니다.</p><p class="l">GPS 위치는 1초에 한 번 들어오기 때문에, 그대로 그리면 표시가 실제 차보다 조금 뒤에 있게 됩니다. 그만큼 앞으로 당겨 그리는 시간입니다.</p><p class="l">서 있을 때와 노선을 벗어났을 때는 앞당기지 않습니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d18-1">메뉴 단추는 옮길 수 없습니다.</div>
-<div class="box d" id="d18-2">안내, 모의 주행, 기록 중에는 화면 배치를 열 수 없습니다.</div>
-<div class="box d" id="d18-3">위치 표시를 바꿔도 음성, 통과음, 카메라 소리가 나는 자리는 바뀌지 않습니다.</div>
+<div class="box d" id="d18-1"><b>옮길 수 없는 것</b><p class="l">메뉴 단추, 그 위의 도움말 물음표, 위쪽 상태창은 자리가 정해져 있습니다. 어느 화면에서든 같은 자리에서 찾을 수 있게 하기 위해서입니다.</p></div>
+<div class="box d" id="d18-2"><b>화면 배치가 눌리지 않을 때</b><p class="l">길 안내, 모의 주행, 기록을 끝내고 첫 화면으로 돌아온 뒤에 누릅니다. 단추를 옮기는 중에 안내를 시작하면 화면 배치는 그만둡니다.</p></div>
+<div class="box d" id="d18-3"><b>위치 표시를 맞추는 법</b><p class="l">정류장이나 횡단보도처럼 눈에 띄는 곳을 지날 때 지도의 표시와 견주어 봅니다. 늦으면 0.2초쯤 늘리고 빠르면 줄입니다.</p><p class="l">운전 중에 맞추지 말고 정차했을 때 바꿉니다.</p><p class="l">바뀌는 것은 눈에 보이는 표시뿐입니다. 안내와 소리가 나는 자리는 이 값과 상관없이 따로 셈합니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

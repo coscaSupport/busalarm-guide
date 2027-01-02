@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,17 +19,18 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>새 노선 제작 요청</h1><div class="way">메뉴 &gt; 노선 제작 요청 &gt; 새 노선 제작 요청</div></div>
 <h2 id="f32">요청 창</h2>
 <div class="box pic"><img src="img/32.webp" width="404" height="1163" alt="요청 창"></div>
-<div class="box n"><i>1</i><div><b>되는 지역</b>지금 되는 지역과 추가 계획입니다.</div></div>
-<div class="box n"><i>2</i><div><b>요청 횟수</b>요청은 한 달에 한 번 보낼 수 있습니다.</div></div>
-<div class="box n"><i>3</i><div><b>회사명·지역명</b>어느 회사, 어느 지역의 노선인지 입력합니다.</div></div>
-<div class="box n"><i>4</i><div><b>노선 번호</b>만들 노선의 번호를 입력합니다.</div></div>
-<div class="box n"><i>5</i><div><b>전달할 내용</b>기점과 종점처럼 노선을 찾는 데 도움이 되는 내용을 입력합니다.</div></div>
-<div class="box n"><i>6</i><div><b>앱으로 보내기</b>요청을 보냅니다.</div></div>
+<div class="box n"><i>1</i><div><b>되는 지역</b>지금 되는 지역과 추가 계획입니다.<p class="l">지금 검색되는 곳은 경기도입니다. 다른 지역이라도 요청은 보낼 수 있고, 요청이 많은 지역부터 추가합니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>요청 횟수</b>요청은 한 달에 한 번 보낼 수 있습니다.<p class="l">새 노선 제작 요청과 이 노선 요청을 합쳐 한 번입니다. 이미 보냈으면 다음에 보낼 수 있는 날짜가 나옵니다.</p><p class="l">처리 중인 요청이 있으면 그 답이 온 뒤에 새로 보낼 수 있습니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>회사명·지역명</b>어느 회사, 어느 지역의 노선인지 입력합니다.<p class="l">'○○운수'나 '용인시'처럼 30자까지 입력합니다. 번호가 같은 노선이 많아서 꼭 필요합니다.</p><p class="l">이 칸과 노선 번호를 모두 채워야 보내기가 눌립니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>노선 번호</b>만들 노선의 번호를 입력합니다.<p class="l">'5100' 또는 '마을 12'처럼 버스 앞에 적힌 그대로 입력합니다. 30자까지 됩니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>전달할 내용</b>기점과 종점처럼 노선을 찾는 데 도움이 되는 내용을 입력합니다.<p class="l">'기점 경희대, 종점 강남역, 평일 첫차'처럼 적으면 다른 노선과 헷갈리지 않습니다. 200자까지이고 비워 두어도 보낼 수 있습니다.</p><p class="l">특히 안내가 필요한 교차로나 정류장이 있으면 함께 적습니다.</p></div></div>
+<div class="box n"><i>6</i><div><b>앱으로 보내기</b>요청을 보냅니다.<p class="l">이름, 전화번호, 고유번호가 함께 갑니다. 창에 나온 사용자 정보가 맞는지 먼저 확인합니다.</p><p class="l">보내고 나면 '요청을 보냈습니다'가 나오고, 만든 노선이나 답이 오면 알림으로 알려 드립니다.</p><p class="l">인터넷이 끊겨 보내지 못하면 까닭이 나오고 적은 글은 그대로 남습니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d12-1">처음 요청할 때는 동의, 전화 권한, 이름을 차례로 확인합니다. 한 번 해 두면 다시 묻지 않습니다.</div>
-<div class="box d" id="d12-2">취소한 요청도 한 번으로 셉니다. 보내기 전에 내용을 확인해 주십시오.</div>
+<div class="box d" id="d12-1"><b>동의와 사용자 정보</b><p class="l">요청하거나 안내를 고칠 때는 누가 보낸 것인지 알아야 해서 처음 한 번만 확인합니다.</p><p class="l">1. 개인정보 수집·이용에 동의합니다. '자세히'를 누르면 무엇을 왜 모으는지 볼 수 있습니다.</p><p class="l">2. 전화 권한을 허용하면 앱이 이 휴대폰의 번호를 읽어 채웁니다. 읽지 못하는 휴대폰은 번호를 고르는 창이 나옵니다.</p><p class="l">3. 이름을 입력하고 저장하면 누르던 기능이 이어집니다.</p><p class="l">이름과 전화번호는 메뉴 &gt; 노선 제작 요청 &gt; 사용자 정보에서 언제든 바꿀 수 있습니다.</p></div>
+<div class="box d" id="d12-2"><b>보내기 전에 확인할 것</b><p class="l">보낸 뒤 바로 취소해도 한 번 보낸 것으로 세어, 한 달 뒤 같은 날부터 다시 보낼 수 있습니다. 회사명과 번호가 맞는지 확인하고 보냅니다.</p><p class="l">먼저 공식 노선 검색에서 그 번호가 있는지 찾아봅니다. 있으면 요청하지 않아도 바로 쓸 수 있습니다.</p></div>
+<div class="box d" id="d12-3"><b>노선을 받은 뒤</b><p class="l">만든 노선은 메뉴 &gt; 노선 제작 요청 &gt; 내 요청과 도착한 노선에서 받습니다. 검색해서 저장해 둘 수 있는 수에는 세지 않습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

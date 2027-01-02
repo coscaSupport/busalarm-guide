@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,17 +19,19 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>앱 정보</h1><div class="way">메뉴 &gt; 앱 정보</div></div>
 <h2 id="f50">앱 정보 묶음</h2>
 <div class="box pic"><img src="img/50.webp" width="404" height="828" alt="앱 정보 묶음"></div>
-<div class="box n"><i>1</i><div><b>앱 소개</b>앱을 소개하는 쪽을 엽니다.</div></div>
-<div class="box n"><i>2</i><div><b>업데이트</b>지금 버전을 보고 스토어에서 업데이트합니다.</div></div>
-<div class="box n"><i>3</i><div><b>데이터 사용량</b>앱이 쓴 인터넷 사용량을 봅니다.</div></div>
-<div class="box n"><i>4</i><div><b>이용약관</b>이용약관을 봅니다.</div></div>
-<div class="box n"><i>5</i><div><b>개인정보처리방침</b>개인정보를 어떻게 다루는지 봅니다.</div></div>
+<div class="box n"><i>1</i><div><b>앱 소개</b>앱을 소개하는 쪽을 엽니다.<p class="l">인터넷 창으로 열립니다. 무엇을 할 수 있는 앱인지 다른 사람에게 보여 줄 때 씁니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>업데이트</b>지금 버전을 보고 스토어에서 업데이트합니다.<p class="l">창 위쪽에 지금 버전이 나옵니다. '스토어에서 업데이트'를 눌렀을 때 스토어에 '업데이트' 단추가 있으면 새 버전이 나온 것이고, '열기'만 있으면 가장 새 버전입니다.</p><p class="l">'업데이트 내역 보기'를 누르면 버전마다 무엇이 바뀌었는지 볼 수 있습니다.</p><p class="l">업데이트해도 저장된 노선과 설정은 그대로 남습니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>데이터 사용량</b>앱이 쓴 인터넷 사용량을 봅니다.<p class="l">이 앱이 쓴 인터넷의 양만 나옵니다. 지도를 많이 움직이거나 위성 지도를 쓰면 늘어납니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>이용약관</b>이용약관을 봅니다.<p class="l">처음 시작할 때 보신 이용약관과 같습니다. 인터넷이 없어도 볼 수 있습니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>개인정보처리방침</b>개인정보를 어떻게 다루는지 봅니다.<p class="l">무엇을 모으고 얼마나 두었다가 지우는지, 열람이나 삭제를 어떻게 요청하는지 적혀 있습니다. 인터넷 창으로 열립니다.</p></div></div>
 <h2 id="f51">데이터 사용량</h2>
 <div class="box pic"><img src="img/51.webp" width="404" height="420" alt="데이터 사용량"></div>
-<div class="box n"><i>1</i><div><b>이번 실행</b>앱을 켠 뒤 쓴 양입니다.</div></div>
-<div class="box n"><i>2</i><div><b>기간별</b>오늘, 최근 7일, 이번 달, 직접 정한 기간의 양입니다.</div></div>
+<div class="box n"><i>1</i><div><b>이번 실행</b>앱을 켠 뒤 쓴 양입니다.<p class="l">앱을 완전히 껐다 켜면 0부터 다시 셉니다. 한 번 운행하는 데 얼마나 쓰는지 볼 때 좋습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>기간별</b>오늘, 최근 7일, 이번 달, 직접 정한 기간의 양입니다.<p class="l">'기간 지정'을 누르면 시작일과 종료일을 달력에서 고릅니다. 요금제의 시작일에 맞춰 한 달 사용량을 볼 때 씁니다.</p><p class="l">기록이 없는 기간에는 '기록된 사용량이 없습니다'라고 나옵니다.</p></div></div>
+<h2>자세한 설명</h2>
+<div class="box d" id="d20-1"><b>데이터를 아끼려면</b><p class="l">지도를 그리는 데 데이터가 가장 많이 듭니다. 지도를 볼 필요가 없으면 첫 화면 오른쪽 아래의 지도 끄기를 누르고 음성으로만 안내를 듣습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

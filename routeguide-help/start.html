@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,21 +19,21 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>처음 시작</h1><div class="way">앱을 처음 열면 나옵니다</div></div>
 <h2 id="f1">이용 안내와 동의</h2>
 <div class="box pic"><img src="img/01.webp" width="404" height="668" alt="이용 안내와 동의"></div>
-<div class="box n"><i>1</i><div><b>이용 안내</b>접근권한 안내, 이용약관, 개인정보처리방침, 수집·이용 동의가 한 화면에 이어집니다. 되는 지역도 여기에 적혀 있습니다.</div></div>
-<div class="box n"><i>2</i><div><b>아래로 스크롤</b>누를 때마다 한 화면씩 내려갑니다. 맨 끝까지 가면 이 자리가 &#x27;동의하기&#x27;로 바뀝니다.</div></div>
+<div class="box n"><i>1</i><div><b>이용 안내</b>접근권한 안내, 이용약관, 개인정보처리방침, 수집·이용 동의가 한 화면에 이어집니다. 되는 지역도 여기에 적혀 있습니다.<p class="l">위에서부터 접근권한 안내, 이용약관, 개인정보처리방침, 수집·이용 동의가 차례로 나옵니다. 답은 맨 끝에서 한 번만 합니다.</p><p class="l">꼭 필요한 권한은 위치 하나입니다. 전화, 마이크, 음악 및 오디오, 알림, 배터리 절약 제외는 선택이라 허용하지 않아도 그 기능만 쓸 수 없습니다.</p><p class="l">답하지 않고 앱을 닫으면 다음에 켤 때 이 화면이 다시 나옵니다. 약관과 처리방침은 나중에 메뉴 &gt; 앱 정보에서 다시 볼 수 있습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>아래로 스크롤</b>누를 때마다 한 화면씩 내려갑니다. 맨 끝까지 가면 이 자리가 &#x27;동의하기&#x27;로 바뀝니다.<p class="l">겹치거나 빠지는 글 없이 한 화면만큼씩 내려갑니다. 손가락으로 밀어서 내려도 됩니다.</p><p class="l">'동의하지 않기'는 이 자리에 나오지 않고 글 맨 끝에 있습니다.</p></div></div>
 <h2 id="f2">동의 끝부분</h2>
 <div class="box pic"><img src="img/02.webp" width="404" height="628" alt="동의 끝부분"></div>
-<div class="box n"><i>1</i><div><b>동의하기</b>누르면 동의한 것으로 저장되고 휴대폰의 허용 창으로 넘어갑니다.</div></div>
-<div class="box n"><i>2</i><div><b>동의하지 않기</b>길 안내는 쓸 수 있습니다. 노선 제작 요청과 안내 수정은 동의해야 쓸 수 있으며, 그 기능을 누를 때 다시 묻습니다.</div></div>
+<div class="box n"><i>1</i><div><b>동의하기</b>누르면 동의한 것으로 저장되고 휴대폰의 허용 창으로 넘어갑니다.<p class="l">동의하면 길 안내뿐 아니라 노선 제작 요청, 안내 켜고 끄기, 안내 넣기와 방향 바꾸기까지 모두 쓸 수 있습니다.</p><p class="l">누른 뒤에는 휴대폰의 허용 창이 차례로 나옵니다. 위치, 전화, 알림 순서이며, 답을 마치면 지도가 열립니다.</p><p class="l">전화 권한은 이용자를 확인할 때 이 휴대폰의 번호를 읽는 데 씁니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>동의하지 않기</b>길 안내는 쓸 수 있습니다. 노선 제작 요청과 안내 수정은 동의해야 쓸 수 있으며, 그 기능을 누를 때 다시 묻습니다.<p class="l">동의하지 않아도 노선 검색, 안내 자동 설치, 길 안내, 모의 주행, 노선 기록, 과속 카메라 넣기는 그대로 됩니다.</p><p class="l">할 수 없는 것은 노선 제작 요청, 안내 켜고 끄기, 교차로 안내 넣기, 방향 바꾸기입니다. 이 기능을 누르면 동의 창이 다시 나오고, 그때 동의하면 누르던 기능으로 바로 이어집니다.</p><p class="l">동의하지 않으면 노선 도착과 요청에 대한 답을 알림으로 받지 못합니다. 새 버전 알림은 받습니다.</p></div></div>
 <h2 id="f3">위치 허용 창</h2>
 <div class="box pic"><img src="img/03.webp" width="404" height="588" alt="위치 허용 창"></div>
-<div class="box n"><i>1</i><div><b>앱 사용 중에만 허용</b>이것을 누릅니다. 길 안내를 켠 뒤에는 화면을 꺼도 안내가 이어집니다.</div></div>
-<div class="box n"><i>2</i><div><b>정확한 위치</b>&#x27;정확한 위치&#x27;가 선택되어 있어야 합니다. &#x27;대략적인 위치&#x27;로는 정류장과 교차로를 맞출 수 없습니다.</div></div>
+<div class="box n"><i>1</i><div><b>앱 사용 중에만 허용</b>이것을 누릅니다. 길 안내를 켠 뒤에는 화면을 꺼도 안내가 이어집니다.<p class="l">이 앱은 '앱 사용 중에만 허용'이면 충분합니다. '항상 허용'으로 바꾸지 않아도 됩니다.</p><p class="l">화면이 켜져 있을 때 길 안내나 기록을 시작하면, 화면을 끄거나 다른 앱을 열어도 위치를 계속 받습니다.</p><p class="l">'이번만 허용'을 누르면 다음에 쓸 때 다시 묻습니다. '허용 안함'을 눌렀다면 메뉴 &gt; 설정 &gt; 권한 설정에서 켤 수 있습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>정확한 위치</b>&#x27;정확한 위치&#x27;가 선택되어 있어야 합니다. &#x27;대략적인 위치&#x27;로는 정류장과 교차로를 맞출 수 없습니다.<p class="l">창 위쪽의 두 그림 가운데 '정확한 위치' 쪽을 누르고 허용합니다.</p><p class="l">'대략적인 위치'는 실제 자리와 많이 다를 수 있어 노선의 어디를 달리는지 알 수 없습니다.</p><p class="l">이미 대략적인 위치로 허용했다면 휴대폰 설정에서 이 앱의 권한 &gt; 위치로 들어가 '정확한 위치 사용'을 켭니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d1-1">처음 쓰는 차례: 동의 → 위치 허용 → 메뉴에서 공식 노선 검색 → 노선 저장 → 안내 자동 설치 → 노선 따라가기.</div>
-<div class="box d" id="d1-2">지금은 경기도 버스 노선만 됩니다. 서울, 인천, 각 지방은 아직 준비되지 않았습니다. 요청이 많은 지역은 노선을 제작해 추가합니다.</div>
+<div class="box d" id="d1-1"><b>처음 쓰는 차례</b><p class="l">1. 이용 안내를 읽고 동의한 뒤 위치를 허용합니다.</p><p class="l">2. 메뉴 &gt; 노선 관리 &gt; 공식 노선 검색에서 버스 번호를 찾아 저장합니다.</p><p class="l">3. 저장이 끝나면 안내 자동 설치 창이 이어서 열립니다. 거리를 정하고 설치를 누릅니다.</p><p class="l">4. 모의 주행으로 안내를 미리 들어 봅니다. 틀린 방향은 일시정지하고 표지판을 길게 눌러 바꿉니다.</p><p class="l">5. 노선 위에서 오른쪽 아래 노선 따라가기 단추를 누르면 길 안내가 시작됩니다.</p></div>
+<div class="box d" id="d1-2"><b>되는 지역</b><p class="l">경기도에 등록된 버스 노선을 공공데이터에서 찾아 저장합니다. 서울, 인천, 각 지방의 노선은 검색되지 않습니다.</p><p class="l">다른 지역의 노선은 새 노선 제작 요청으로 알려 주십시오. 요청이 많은 지역부터 노선을 제작해 추가합니다.</p><p class="l">직접 달려 기록한 노선은 지역과 상관없이 길 안내에 쓸 수 있습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

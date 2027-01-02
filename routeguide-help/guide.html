@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,32 +19,32 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>길 안내</h1><div class="way">첫 화면 오른쪽 아래 노선 따라가기 단추</div></div>
 <h2 id="f17">안내 중인 화면</h2>
 <div class="box pic"><img src="img/17.webp" width="404" height="788" alt="안내 중인 화면"></div>
-<div class="box n"><i>1</i><div><b>남은 거리</b>노선 이름과 종점까지 남은 거리입니다. 아래 막대는 지나온 만큼 찹니다.</div></div>
-<div class="box n"><i>2</i><div><b>남은 길</b>풀빛 선이 앞으로 갈 길입니다.</div></div>
-<div class="box n"><i>3</i><div><b>지나온 길</b>잿빛 선이 이미 지나온 길입니다.</div></div>
-<div class="box n"><i>4</i><div><b>음성 메모</b>누르면 녹음을 시작하고 다시 누르면 저장합니다.</div></div>
-<div class="box n"><i>5</i><div><b>카메라 기록</b>누르면 지금 자리에 과속 카메라를 기록합니다. 길게 누르면 기록한 목록이 나옵니다.</div></div>
-<div class="box n"><i>6</i><div><b>따라가기 종료</b>길 안내를 끝냅니다.</div></div>
+<div class="box n"><i>1</i><div><b>남은 거리</b>노선 이름과 종점까지 남은 거리입니다. 아래 막대는 지나온 만큼 찹니다.<p class="l">1킬로미터가 안 되면 미터로 나옵니다. 노선을 벗어나면 이 자리가 '노선을 벗어났습니다'로 바뀝니다.</p><p class="l">녹음이나 기록을 마친 소식이 잠깐 나왔다가 다시 남은 거리로 돌아옵니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>남은 길</b>풀빛 선이 앞으로 갈 길입니다.<p class="l">선 위의 화살표가 달릴 방향입니다. 표지판이 있는 자리에 닿으면 그 안내를 말합니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>지나온 길</b>잿빛 선이 이미 지나온 길입니다.<p class="l">달린 만큼 뒤에서부터 잿빛으로 바뀝니다. 왕복하는 길에서 가는 쪽을 이미 지났는지 한눈에 알 수 있습니다.</p><p class="l">가운데에서 안내를 켜면 그 앞쪽은 지나온 길로 칩니다. 그곳의 안내는 말하지 않습니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>음성 메모</b>누르면 녹음을 시작하고 다시 누르면 저장합니다.<p class="l">달리다가 기억해 둘 일을 말로 남깁니다. 녹음하는 동안 단추에 지난 초가 나오고, 한 번에 60초까지 됩니다. 60초가 되면 저절로 저장합니다.</p><p class="l">녹음한 자리와 함께 이 노선에 저장됩니다. 처음 누를 때 마이크 권한을 묻습니다.</p><p class="l">녹음하는 동안에도 길 안내는 멈추지 않습니다. 위치를 받기 전에는 녹음할 수 없습니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>카메라 기록</b>누르면 지금 자리에 과속 카메라를 기록합니다. 길게 누르면 기록한 목록이 나옵니다.<p class="l">누른 그 순간의 자리가 기록되고 제한속도를 고르는 창이 나옵니다. 카메라 바로 옆을 지날 때 누르면 자리가 가장 잘 맞습니다.</p><p class="l">숫자를 누르지 않아도 10초 뒤에 저절로 저장되므로, 운전 중에는 누르기만 하고 나중에 고쳐도 됩니다.</p><p class="l">길게 누르면 이 노선의 카메라가 차례로 나옵니다. 한 줄을 누르면 지도가 그 자리로 옮겨 갑니다.</p></div></div>
+<div class="box n"><i>6</i><div><b>따라가기 종료</b>길 안내를 끝냅니다.<p class="l">누르면 바로 끝나고 첫 화면으로 돌아갑니다. 안내를 켜자마자 두 번 누른 것은 무시하므로 실수로 꺼지지 않습니다.</p><p class="l">휴대폰의 뒤로 가기를 누르면 끝낼지 먼저 묻습니다.</p><p class="l">종점에 닿으면 마지막 안내까지 말한 뒤 저절로 끝나고, 이 단추가 확인 표시로 바뀝니다.</p></div></div>
 <h2 id="f18">안내 표지판</h2>
 <div class="box pic"><img src="img/18.webp" width="404" height="608" alt="안내 표지판"></div>
-<div class="box n"><i>1</i><div><b>방향 표지판</b>다음 교차로에서 갈 방향과 남은 거리입니다.</div></div>
-<div class="box n"><i>2</i><div><b>정류장 표지판</b>다음 정류장까지 남은 거리입니다. 정류장을 지나면 사라집니다.</div></div>
-<div class="box n"><i>3</i><div><b>모의 주행 표시</b>실제 안내가 아니라 모의 주행일 때 보입니다.</div></div>
+<div class="box n"><i>1</i><div><b>방향 표지판</b>다음 교차로에서 갈 방향과 남은 거리입니다.<p class="l">음성 안내가 나오는 순간 나타나고, 교차로에 가까워질수록 숫자가 줄어듭니다. 그 교차로를 지나면 사라집니다.</p><p class="l">음성을 못 들었을 때 이 표지판을 보면 됩니다. 사용 안 함으로 꺼 둔 안내는 표지판도 나오지 않습니다.</p><p class="l">안내가 여러 개 겹치면 가장 가까운 교차로가 나옵니다. 거리는 10미터 단위이고 1킬로미터부터는 '1.2km'처럼 나옵니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>정류장 표지판</b>다음 정류장까지 남은 거리입니다. 정류장을 지나면 사라집니다.<p class="l">정류장 안내를 말하는 순간 나타납니다. 방향 표지판과 함께 나올 수 있으며 서로 지우지 않습니다.</p><p class="l">안내 자동 설치에서 정류장 안내를 넣지 않은 노선에는 나오지 않습니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>모의 주행 표시</b>실제 안내가 아니라 모의 주행일 때 보입니다.<p class="l">이 글자가 보이면 화면의 차는 실제 위치가 아닙니다. 실제로 운행하려면 모의 주행을 끝내고 노선 따라가기를 누릅니다.</p></div></div>
 <h2 id="f19">단속 구간</h2>
 <div class="box pic"><img src="img/19.webp" width="404" height="548" alt="단속 구간"></div>
-<div class="box n"><i>1</i><div><b>제한속도</b>과속 카메라에 가까워지면 나타납니다.</div></div>
-<div class="box n"><i>2</i><div><b>과속 표시</b>제한속도를 넘기면 속도 칸이 붉어지고 화면이 깜빡이며 경고음이 이어집니다.</div></div>
+<div class="box n"><i>1</i><div><b>제한속도</b>과속 카메라에 가까워지면 나타납니다.<p class="l">과속 카메라 설정의 경고 거리 안에 들어서면 나타나고 카메라를 지나면 사라집니다. 처음 값은 200미터 앞입니다.</p><p class="l">나타날 때 접근음이 한 번 나고, 지날 때 지남음이 한 번 납니다.</p><p class="l">신호 위반만 보는 카메라에는 제한속도가 없어 이 표지가 나오지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>과속 표시</b>제한속도를 넘기면 속도 칸이 붉어지고 화면이 깜빡이며 경고음이 이어집니다.<p class="l">경고음은 0.9초마다 되풀이되고 화면은 1초에 한 번씩 붉게 깜빡입니다. 속도를 제한속도 아래로 줄이면 바로 멈춥니다.</p><p class="l">깜빡이는 동안에도 지도가 비쳐 보이고 단추를 누를 수 있습니다.</p><p class="l">몇 킬로미터를 넘었을 때 울릴지는 메뉴 &gt; 설정 &gt; 과속 카메라 설정의 경고 속도에서 바꿉니다.</p></div></div>
 <h2 id="f20">어느 길인지 선택</h2>
 <div class="box pic"><img src="img/20.webp" width="404" height="760" alt="어느 길인지 선택"></div>
-<div class="box n"><i>1</i><div><b>몇 번째 길</b>같은 자리를 여러 번 지나는 노선에서 지금 달리는 것이 몇 번째인지 선택합니다.</div></div>
+<div class="box n"><i>1</i><div><b>몇 번째 길</b>같은 자리를 여러 번 지나는 노선에서 지금 달리는 것이 몇 번째인지 선택합니다.<p class="l">같은 길을 같은 방향으로 두 번 이상 지나는 노선에서 안내를 켰을 때 나옵니다. 방향이 같아 앱이 혼자 가릴 수 없기 때문입니다.</p><p class="l">출발해서 몇 킬로미터 지난 자리인지를 보고 지금에 맞는 줄을 누른 뒤 확인을 누릅니다. 그림의 선을 눌러도 선택됩니다.</p><p class="l">그림은 한 손가락으로 끌어 옮기고 두 손가락으로 크게 볼 수 있습니다.</p><p class="l">선택하지 않고 출발하면 가장 가까운 선으로 안내합니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d7-1">노선 가운데에서도 켤 수 있습니다. 가는 방향을 보고 맞는 길에 붙으며, 잘못 붙었으면 &#x27;삐뽀삐뽀&#x27; 소리를 내고 맞는 길로 옮깁니다.</div>
-<div class="box d" id="d7-2">노선을 벗어나면 상태창에 알립니다. 노선으로 돌아와 같은 방향으로 달리면 그 자리부터 다시 안내합니다.</div>
-<div class="box d" id="d7-3">화면을 끄거나 다른 앱을 열어도 음성과 알림음은 계속 나옵니다.</div>
-<div class="box d" id="d7-4">받은 노선은 출발하고 30초 뒤 사용할 수 있는 노선인지 확인합니다. 이때 인터넷이 1분 동안 이어지지 않으면 안내가 끝납니다.</div>
-<div class="box d" id="d7-5">제한속도는 카메라에 적힌 값입니다. 실제 표지판을 먼저 따라 주십시오.</div>
+<div class="box d" id="d7-1"><b>노선 가운데에서 켜기</b><p class="l">꼭 기점에서 켜지 않아도 됩니다. 앱이 가는 방향과 맞는 길을 찾아 그 자리부터 안내하고, 지나온 안내는 말하지 않습니다.</p><p class="l">서 있을 때는 방향을 알 수 없어 기다리기도 합니다. 조금 달리면 시작됩니다.</p><p class="l">맞은편 길에 잘못 붙었다면 달리는 방향을 보고 스스로 고치고, 이때 '삐뽀삐뽀' 소리가 납니다.</p></div>
+<div class="box d" id="d7-2"><b>노선을 벗어났을 때</b><p class="l">공사나 사고로 돌아가도 안내를 끌 필요가 없습니다. 노선을 벗어나면 안내를 잠시 멈추고 기다립니다.</p><p class="l">노선으로 돌아와 같은 방향으로 몇 초 달리면 그 자리부터 다시 안내합니다. 건너뛴 곳의 안내를 뒤늦게 몰아서 말하지 않습니다.</p><p class="l">돌아가는 길을 새로 찾아 주지는 않습니다.</p></div>
+<div class="box d" id="d7-3"><b>화면을 꺼도 되는지</b><p class="l">화면을 끄거나 전화, 카카오톡 같은 다른 앱을 열어도 음성 안내, 정류장 통과음, 카메라 소리가 계속 나옵니다. 알림 줄에 '따라가기'가 보이면 안내 중입니다.</p><p class="l">화면을 껐을 때 끊긴다면 메뉴 &gt; 설정 &gt; 권한 설정에서 배터리 절약 제외를 켭니다.</p></div>
+<div class="box d" id="d7-4"><b>받은 노선의 인터넷 확인</b><p class="l">제작해 드린 노선은 먼저 출발하고, 30초 뒤에 사용할 수 있는 노선인지 한 번 확인합니다. 확인이 끝나면 그 운행에서는 다시 묻지 않으므로 그 뒤에는 인터넷이 끊겨도 됩니다.</p><p class="l">확인할 때 인터넷이 끊겨 있으면 10초마다 다시 해 보고, 1분 동안 이어지지 않으면 까닭을 말한 뒤 안내를 끝냅니다. 데이터를 켜고 다시 시작하면 됩니다.</p><p class="l">검색해서 저장한 노선과 직접 기록한 노선은 확인하지 않습니다.</p></div>
+<div class="box d" id="d7-5"><b>제한속도를 볼 때</b><p class="l">화면의 제한속도는 카메라를 기록할 때 넣은 숫자입니다. 도로의 제한속도가 바뀌어도 저절로 바뀌지 않습니다.</p><p class="l">실제 표지판과 다르면 안내를 끝낸 뒤 지도에서 카메라를 꾹 눌러 고칩니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,19 +19,20 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>소리 맞추기</h1><div class="way">메뉴 &gt; 설정</div></div>
 <h2 id="f44">알림음·목소리 크기</h2>
 <div class="box pic"><img src="img/44.webp" width="404" height="826" alt="알림음·목소리 크기"></div>
-<div class="box n"><i>1</i><div><b>알림음 크기</b>정류장 통과음과 과속 카메라 소리의 크기입니다. 처음 값은 90입니다.</div></div>
-<div class="box n"><i>2</i><div><b>알림음 듣기</b>지금 크기로 소리를 들어 봅니다.</div></div>
-<div class="box n"><i>3</i><div><b>목소리 크기</b>안내 목소리의 크기입니다. 처음 값은 100입니다.</div></div>
-<div class="box n"><i>4</i><div><b>목소리 듣기</b>지금 크기로 목소리를 들어 봅니다.</div></div>
+<div class="box n"><i>1</i><div><b>알림음 크기</b>정류장 통과음과 과속 카메라 소리의 크기입니다. 처음 값은 90입니다.<p class="l">0은 소리 없음, 100은 가장 큰 소리입니다. 막대를 움직이면 바로 저장됩니다.</p><p class="l">말로 하는 안내는 이 막대로 커지거나 작아지지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>알림음 듣기</b>지금 크기로 소리를 들어 봅니다.<p class="l">정류장 통과음과 카메라 소리를 따로 들어 볼 수 있습니다. 운행할 때와 같은 휴대폰 음량으로 맞춰 놓고 들어야 정확합니다.</p><p class="l">차에 블루투스를 연결해 쓴다면 연결한 채로 들어 봅니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>목소리 크기</b>안내 목소리의 크기입니다. 처음 값은 100입니다.<p class="l">처음 값 100이 가장 큰 소리입니다. 더 크게 하려면 휴대폰의 음량 단추를 올립니다.</p><p class="l">직접 녹음한 안내의 소리도 이 막대를 따릅니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>목소리 듣기</b>지금 크기로 목소리를 들어 봅니다.<p class="l">'목소리 크기를 확인합니다'라고 말합니다. 말이 나오지 않으면 휴대폰 설정의 글자 읽어 주기(TTS)에서 한국어 음성을 설치합니다.</p></div></div>
 <h2 id="f45">정류장 통과음</h2>
 <div class="box pic"><img src="img/45.webp" width="404" height="498" alt="정류장 통과음"></div>
-<div class="box n"><i>1</i><div><b>앞당김 거리</b>정류장 몇 미터 앞에서 통과음을 낼지 정합니다. 0에서 100미터까지입니다.</div></div>
-<div class="box n"><i>2</i><div><b>정류장음</b>통과음으로 쓸 소리를 바꿉니다. 목록에서 누르면 바로 들립니다.</div></div>
+<div class="box n"><i>1</i><div><b>앞당김 거리</b>정류장 몇 미터 앞에서 통과음을 낼지 정합니다. 0에서 100미터까지입니다.<p class="l">처음 값은 15미터이고 5미터씩 바뀝니다. 0이면 '앞당기지 않음'입니다.</p><p class="l">빠르게 달릴수록 조금 더 앞에서 납니다. 소리가 난 뒤 정류장에 닿기까지의 시간을 비슷하게 맞추기 위해서입니다.</p><p class="l">정류장 앞에서 말하는 음성 안내의 거리는 여기가 아니라 안내 자동 설치에서 바꿉니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>정류장음</b>통과음으로 쓸 소리를 바꿉니다. 목록에서 누르면 바로 들립니다.<p class="l">처음에는 '실로폰 딩동'입니다. 과속 카메라 소리와 다른 것을 골라야 듣고 바로 구별됩니다.</p><p class="l">누르면 바로 저장되므로 마음에 드는 소리가 들렸을 때 닫기를 누르면 됩니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d17-1">두 막대는 따로 움직입니다. 알림음을 목소리보다 크게 듣고 싶으면 목소리를 낮추고 휴대폰 음량을 올립니다.</div>
-<div class="box d" id="d17-2">통과음이 정류장을 지난 뒤에 울리면 거리를 늘리고, 너무 일찍 울리면 줄입니다.</div>
+<div class="box d" id="d17-1"><b>알림음이 목소리에 묻힐 때</b><p class="l">휴대폰의 음량 단추는 알림음과 목소리를 함께 키우고 줄입니다. 그래서 음량만 올리면 둘의 차이는 그대로입니다.</p><p class="l">목소리를 70쯤으로 낮추고 휴대폰 음량을 올리면 알림음이 더 또렷하게 들립니다. 두 막대는 서로를 바꾸지 않습니다.</p></div>
+<div class="box d" id="d17-2"><b>통과음 맞추는 차례</b><p class="l">먼저 15미터로 한 번 운행합니다. 정류장을 지나서 울리면 10미터쯤 늘리고, 너무 일찍 울리면 줄입니다.</p><p class="l">모의 주행으로 확인할 때는 1배속으로 둡니다.</p></div>
+<div class="box d" id="d17-3"><b>소리가 전혀 나지 않을 때</b><p class="l">이 창의 두 막대가 0이 아닌지, 휴대폰의 미디어 음량이 꺼져 있지 않은지, 블루투스로 다른 기기에 연결되어 있지 않은지 차례로 봅니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>

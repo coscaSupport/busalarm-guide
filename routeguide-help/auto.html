@@ -11,6 +11,7 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 .way{font-size:14px;color:#52697D}.pic{padding:8px}.pic img{width:100%;max-width:404px;height:auto;display:block;margin:0 auto}
 .n{display:flex;gap:11px;align-items:flex-start;margin-bottom:8px}.n i{flex:none;width:25px;height:25px;border-radius:50%;background:#E53935;color:#fff;font:800 13px/25px sans-serif;text-align:center;margin-top:1px}.n b{display:block;color:#C62828}
 .d{border-left:4px solid #6189AB}.d b{display:block}a.row{display:block;text-decoration:none;color:inherit}a.row b{display:block;font-size:16px}a.btn{display:block;text-align:center;text-decoration:none;color:#1B3A93;font-weight:700;background:linear-gradient(#fff,#E9F0F6)}
+.l{background:#F5F8FA;border:1px solid #DCE4EA;border-radius:6px;padding:7px 10px;margin-top:7px}
 </style>
 </head>
 <body>
@@ -18,26 +19,26 @@ h1{font-size:21px;color:#1B3A93}h2{font-size:17px;background:#DBE7F0;border:1px 
 <div class="box"><h1>안내 자동 설치</h1><div class="way">저장된 노선 &gt; 모두 보기 &gt; 점 세 개 &gt; 정류장·교차로 안내 자동 설치</div></div>
 <h2 id="f12">정류장 안내</h2>
 <div class="box pic"><img src="img/12.webp" width="404" height="640" alt="정류장 안내"></div>
-<div class="box n"><i>1</i><div><b>정류장 안내</b>체크하면 정류장 앞에서 말해 주는 안내를 넣습니다.</div></div>
-<div class="box n"><i>2</i><div><b>안내 거리</b>정류장 몇 미터 앞에서 말할지 선택합니다. 50, 100, 150, 200미터가 있습니다.</div></div>
+<div class="box n"><i>1</i><div><b>정류장 안내</b>체크하면 정류장 앞에서 말해 주는 안내를 넣습니다.<p class="l">괄호 안의 숫자는 이 노선의 정류장 수입니다. 체크하면 정류장마다 앞에서 '정류장. 100미터 앞, 시청앞 입니다.'처럼 이름을 말합니다.</p><p class="l">정류장 자료가 없는 노선은 체크할 수 없습니다. 직접 달려 기록한 노선이 그렇습니다.</p><p class="l">이 음성과 별도로, 정류장을 지날 때 나는 짧은 통과음은 체크하지 않아도 나옵니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>안내 거리</b>정류장 몇 미터 앞에서 말할지 선택합니다. 50, 100, 150, 200미터가 있습니다.<p class="l">하나만 고를 수 있고 처음 값은 100미터입니다. 빠르게 달리는 길이 많으면 150이나 200, 천천히 다니는 동네 길이면 50이 알맞습니다.</p><p class="l">이미 설치한 노선이면 지금 쓰는 거리가 선택된 채로 열립니다.</p></div></div>
 <h2 id="f13">교차로 안내</h2>
 <div class="box pic"><img src="img/13.webp" width="404" height="825" alt="교차로 안내"></div>
-<div class="box n"><i>1</i><div><b>교차로 안내</b>체크하면 교차로 앞에서 가는 방향을 말해 주는 안내를 넣습니다.</div></div>
-<div class="box n"><i>2</i><div><b>안내 거리</b>여러 개를 함께 선택할 수 있습니다. 300과 100을 선택하면 300미터 앞과 100미터 앞에서 두 번 말합니다.</div></div>
-<div class="box n"><i>3</i><div><b>직진 안내</b>처음에는 꺼져 있습니다. 끄면 표지판만 두고 말하지 않습니다.</div></div>
-<div class="box n"><i>4</i><div><b>설치 미리보기</b>새로 넣는 수와 삭제되는 수를 미리 보여 줍니다.</div></div>
-<div class="box n"><i>5</i><div><b>설치</b>누르면 안내를 넣습니다.</div></div>
-<div class="box n"><i>6</i><div><b>모두 삭제</b>넣은 정류장 안내와 교차로 안내를 모두 삭제합니다. 직접 넣거나 바꾼 교차로 안내도 삭제됩니다.</div></div>
+<div class="box n"><i>1</i><div><b>교차로 안내</b>체크하면 교차로 앞에서 가는 방향을 말해 주는 안내를 넣습니다.<p class="l">길이 꺾이는 교차로를 앱이 노선 모양으로 찾아 안내를 넣습니다. '우회전. 200미터 앞, 우회전 입니다.'처럼 말합니다.</p><p class="l">체크를 빼면 교차로 안내는 새로 넣지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>안내 거리</b>여러 개를 함께 선택할 수 있습니다. 300과 100을 선택하면 300미터 앞과 100미터 앞에서 두 번 말합니다.<p class="l">2킬로미터, 1킬로미터, 600, 300, 200, 100, 50미터가 있습니다. 처음에는 200과 100이 선택되어 있습니다.</p><p class="l">고속도로처럼 빠른 길은 1킬로미터나 600미터를 함께 고르면 미리 차로를 바꿀 수 있습니다. 많이 고를수록 자주 말합니다.</p><p class="l">앞 교차로와 가까워 그 거리의 안내를 넣을 자리가 없으면 그 안내는 건너뜁니다.</p></div></div>
+<div class="box n"><i>3</i><div><b>직진 안내</b>처음에는 꺼져 있습니다. 끄면 표지판만 두고 말하지 않습니다.<p class="l">'사용 안 함'이면 직진 교차로에 회색 표지판만 서고 말하지 않습니다. 필요한 곳만 지도에서 표지판을 꾹 눌러 켭니다.</p><p class="l">'사용함'으로 바꾸면 새로 넣는 직진 안내가 모두 말합니다. 이미 들어 있는 직진 안내는 바뀌지 않습니다.</p></div></div>
+<div class="box n"><i>4</i><div><b>설치 미리보기</b>새로 넣는 수와 삭제되는 수를 미리 보여 줍니다.<p class="l">거리를 바꿀 때마다 숫자를 다시 셉니다. 설치를 누르기 전에는 아무것도 바뀌지 않으므로 숫자를 보며 골라도 됩니다.</p><p class="l">'예전 안내 삭제'가 나오면 전에 다른 거리로 넣은 자동 안내가 지워진다는 뜻입니다. '새로 넣을 안내가 없습니다'라고 나오면 이미 모두 들어 있는 것입니다.</p></div></div>
+<div class="box n"><i>5</i><div><b>설치</b>누르면 안내를 넣습니다.<p class="l">미리보기 숫자대로 한꺼번에 들어갑니다. 바뀔 것이 없으면 눌리지 않습니다.</p><p class="l">설치를 마치면 결과가 나오고, 다음에 시작하는 길 안내부터 말합니다.</p></div></div>
+<div class="box n"><i>6</i><div><b>모두 삭제</b>넣은 정류장 안내와 교차로 안내를 모두 삭제합니다. 직접 넣거나 바꾼 교차로 안내도 삭제됩니다.<p class="l">누르면 정말 삭제할지 한 번 더 묻습니다. 지도에서 직접 넣거나 방향을 바꾼 교차로 안내까지 사라지므로 잘 확인합니다.</p><p class="l">노선, 정류장, 과속 카메라와 그 앞 안내는 그대로 남습니다.</p><p class="l">안내가 하나도 없는 노선에는 이 단추가 나오지 않습니다.</p></div></div>
 <h2 id="f14">설치 결과</h2>
 <div class="box pic"><img src="img/14.webp" width="404" height="563" alt="설치 결과"></div>
-<div class="box n"><i>1</i><div><b>설치 결과</b>넣은 안내의 수입니다.</div></div>
-<div class="box n"><i>2</i><div><b>확인할 교차로</b>직진인지 회전인지 뚜렷하지 않은 곳의 수입니다. 지도에서 표지판을 길게 눌러 방향을 바꿀 수 있습니다.</div></div>
+<div class="box n"><i>1</i><div><b>설치 결과</b>넣은 안내의 수입니다.<p class="l">새로 들어간 정류장 안내와 교차로 안내의 수입니다. 이미 있던 안내는 세지 않습니다.</p></div></div>
+<div class="box n"><i>2</i><div><b>확인할 교차로</b>직진인지 회전인지 뚜렷하지 않은 곳의 수입니다. 지도에서 표지판을 길게 눌러 방향을 바꿀 수 있습니다.<p class="l">길이 조금 휘어서 앱이 직진인지 회전인지 가리기 어려운 교차로입니다. 처음 가는 노선이면 모의 주행으로 이런 곳을 먼저 확인합니다.</p><p class="l">지도에서 표지판의 화살표가 실제와 다르면 꾹 눌러 바꿉니다. 바꾼 곳은 이 수에서 빠집니다.</p></div></div>
 <h2>자세한 설명</h2>
-<div class="box d" id="d5-1">자동으로 넣은 안내는 확인되지 않아 틀릴 수 있습니다. 실제 도로와 표지판을 먼저 따라 주십시오.</div>
-<div class="box d" id="d5-2">거리를 바꿔 다시 설치하면 예전 거리의 자동 안내는 삭제되고 새 거리로 들어갑니다. 직접 바꾼 안내는 그대로 남습니다.</div>
-<div class="box d" id="d5-3">제작해 드린 노선은 이미 확인한 안내가 들어 있어 이 메뉴가 나오지 않습니다.</div>
+<div class="box d" id="d5-1"><b>안내가 틀릴 수 있는 까닭</b><p class="l">앱은 노선이 꺾인 모양만 보고 방향을 정합니다. 그래서 굽은 길을 회전으로 보거나, 비스듬한 갈림길을 직진으로 볼 수 있습니다.</p><p class="l">그래서 저장된 노선 목록에 '자동 설치 · 확인되지 않음'이 보입니다. 운행하기 전에 모의 주행으로 한 번 들어 보고, 달릴 때는 실제 도로와 표지판을 먼저 따라 주십시오.</p></div>
+<div class="box d" id="d5-2"><b>거리를 바꿔 다시 설치하기</b><p class="l">이 창을 다시 열어 거리를 바꾸고 설치를 누르면 됩니다. 선택하지 않은 거리의 자동 안내는 지워지고 새 거리의 안내가 들어갑니다.</p><p class="l">방향을 바꾼 안내, 직접 넣은 안내, 과속 카메라 안내는 지우지 않습니다. 한 교차로의 안내를 모두 꺼 두었으면 새 안내도 꺼진 채로 들어갑니다.</p></div>
+<div class="box d" id="d5-3"><b>이 메뉴가 보이지 않는 노선</b><p class="l">제작해 드린 노선에는 사람이 확인한 안내가 이미 들어 있습니다. 자동 안내와 섞이지 않게 이 메뉴를 숨겨 둡니다.</p><p class="l">그런 노선도 지도에서 표지판을 꾹 눌러 하나씩 끄거나 방향을 바꿀 수 있습니다.</p></div>
 <a class="box btn" href="index.html">도움말 목록</a>
 </main>
-<script src="spots.js?v=3"></script>
+<script src="spots.js?v=4"></script>
 </body>
 </html>
