@@ -3,55 +3,63 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>코스카의 앱 소개</title>
+<title>버스 내비게이션</title>
 <style>
-body{font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;padding:24px;line-height:1.7;color:#212121}
-h1{font-size:24px;margin:0 0 8px}
-h2{font-size:18px;margin:32px 0 8px}
-a.btn{display:block;position:relative;background:linear-gradient(#2E7D32,#1B5E20);color:#fff;text-decoration:none;padding:14px;border-radius:0;border-bottom:3px solid #12441A;text-align:center;margin:12px 0;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
-a.btn::after{content:"";position:absolute;top:0;right:0;width:14px;height:14px;background:linear-gradient(to left bottom,transparent 50%,#8FC79A 50%)}
-.box{position:relative;background:#F3F5F7;border:1px solid #E1E5EA;border-radius:0;padding:16px;margin:16px 0;clip-path:polygon(0 0,calc(100% - 16px) 0,100% 16px,100% 100%,0 100%)}
-.box::after{content:"";position:absolute;top:0;right:0;width:16px;height:16px;background:linear-gradient(to left bottom,transparent 50%,#C9D3DC 50%)}
-.sub{font-size:13px;color:#90A4AE;margin:8px 0 0}
-.notice{display:block;position:relative;background:#E8F5E9;color:#1B5E20;border:1px solid #A5D6A7;padding:14px;border-radius:0;text-align:center;margin:12px 0;font-weight:bold;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%)}
-.notice::after{content:"";position:absolute;top:0;right:0;width:14px;height:14px;background:linear-gradient(to left bottom,transparent 50%,#A5D6A7 50%)}
-.notice span{display:block;font-size:13px;font-weight:normal;color:#2E7D32;margin-top:4px}
-/* 2026-11-25 코스카님: 문단마다 사각 테두리(접힌 귀퉁이 없음) - 가독성 */
-p:not(.sub):not(.lead),li{border:1px solid #CFD8DC;background:#fff;padding:10px 12px;margin:8px 0;border-radius:0}
-ul{list-style:none;padding-left:0}
-ol{padding-left:0;list-style-position:inside}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,sans-serif;background:#F3F5F7;color:#26323D;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:640px;margin:0 auto;padding:14px 12px 40px}
+.box{background:#fff;border:1px solid #CFD8DC;border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.top{display:flex;gap:14px;align-items:center;background:linear-gradient(#fff,#E4EDF5);border-color:#BCCFDE}
+.top img{flex:none;width:68px;height:68px;border-radius:16px}
+h1{font-size:23px;line-height:1.3;color:#1B3A93}
+.top p{font-size:15px;color:#52697D;margin-top:2px}
+h2{font-size:17px;background:#DBE7F0;border:1px solid #BCCFDE;border-radius:8px;padding:9px 14px;margin:22px 0 10px;color:#1B3347}
+.pic{padding:8px}.pic svg{display:block;width:100%;height:auto;border-radius:5px}
+.d{border-left:4px solid #6189AB}.d b{display:block;color:#1B3A93}.d span{display:block;font-size:15px}
+.warn{border-left:4px solid #C62828}.warn b{display:block;color:#C62828}
+.install{display:block;text-align:center;text-decoration:none;color:#fff;font-size:18px;font-weight:700;padding:14px;margin-bottom:10px;border:1px solid #14296B;border-radius:8px;background:linear-gradient(#4A6FD0,#1B3A93);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 3px 0 #14296B,0 5px 10px rgba(27,58,147,.25)}
+.install small{display:block;font-size:13px;font-weight:400;color:#DCE6FA}
+.install:active{transform:translateY(2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 1px 0 #14296B}
+.install:focus-visible{outline:3px solid #F9A825;outline-offset:2px}
+@media(min-width:560px){.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.grid .box{margin:0}}
 </style>
 </head>
 <body>
-<h1>버스 전용 내비게이션 앱</h1>
-<div class="box">
-<p><strong>지금은 경기도 버스 노선만 됩니다.</strong></p>
-<p>서울, 인천, 각 지방은 아직 준비되지 않았습니다.</p>
-<p>요청이 많은 지역은 노선을 제작해 추가합니다.</p>
+<main>
+<div class="box top"><img src="data:image/webp;base64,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" alt=""><div><h1>버스 내비게이션</h1><p>정해진 버스 노선 그대로 안내합니다</p></div></div>
+<div class="box pic">
+<svg viewBox="0 0 600 330" role="img" aria-label="노선을 따라 안내하는 화면 그림. 200미터 앞 우회전, 80미터 앞 정류장" font-family="system-ui,sans-serif">
+<rect width="600" height="330" fill="#F2F0EA"/>
+<path d="M0 0h95v80H0zM250 215h150v115H250zM455 0h145v45H455z" fill="#DDE9D2"/><path d="M0 250q60-10 75 80H0z" fill="#BFDDF0"/>
+<g stroke="#fff" stroke-width="18" fill="none"><path d="M0 100h600M0 205h600M118 0v330M232 0v330M425 0v330"/></g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round"><path d="M118 330V225q0-20 20-20h10" stroke="#6E6E6E" stroke-width="15"/><path d="M148 205h64q20 0 20-20v-65q0-20 20-20h153q20 0 20-20V0" stroke="#1B7F35" stroke-width="17"/><path d="M148 205h64q20 0 20-20v-65q0-20 20-20h153q20 0 20-20V0" stroke="#35C05A" stroke-width="11"/></g>
+<circle cx="148" cy="205" r="17" fill="#1565C0" opacity=".2"/><circle cx="148" cy="205" r="10" fill="#1565C0" stroke="#fff" stroke-width="3"/>
+<g id="s" transform="translate(325 100)"><circle r="14" fill="#0D57B0" stroke="#fff" stroke-width="2"/><path d="M-6-7h12v11H-6zM-4 4v3M4 4v3" fill="#fff" stroke="#fff" stroke-width="2"/></g>
+<g transform="translate(232 150)"><circle r="14" fill="#0D57B0" stroke="#fff" stroke-width="2"/><path d="M-5 7V-2H5M1-6l5 4-5 4" fill="none" stroke="#fff" stroke-width="2.6"/></g>
+<g fill="#0D57B0" stroke="#fff" stroke-width="3"><rect x="470" y="62" width="112" height="116" rx="12"/><rect x="470" y="190" width="112" height="116" rx="12"/></g>
+<path d="M506 124V98h34M528 82l18 16-18 16" fill="none" stroke="#fff" stroke-width="9"/>
+<g fill="#fff"><rect x="504" y="205" width="44" height="46" rx="6"/><rect x="509" y="248" width="9" height="10" rx="2"/><rect x="534" y="248" width="9" height="10" rx="2"/></g><rect x="509" y="213" width="34" height="18" rx="2" fill="#0D57B0"/><circle cx="512" cy="240" r="3" fill="#0D57B0"/><circle cx="540" cy="240" r="3" fill="#0D57B0"/>
+<g fill="#fff" font-size="30" font-weight="800" text-anchor="middle"><text x="526" y="164">200m</text><text x="526" y="292">80m</text></g>
+</svg>
 </div>
-<a class="btn"
-   href="mailto:routeguideAdmin@gmail.com?subject=버스 네비게이션 앱 문의드립니다&body=안녕하세요. 버스 네비게이션 앱 문의드립니다.">
-   [네비게이션 앱] 이메일 보내기
-</a>
-<a class="btn" href="https://open.kakao.com/o/snh7QQTi">[네비게이션] 카카오톡 오픈 채팅방</a>
-<div class="box">
-<p>정해진 노선(버스)의 노선을 따라 안전하게 운행 하도록 안내하는 최초의 유일한 안드로이드 스마트폰 앱입니다.</p>
-<p>저는 현재 경기도에서 버스 승무원으로 근무하고 있습니다.<br>
-    노선을 익히기 힘든 승무원분들의 고충을 누구보다 잘 알기에 이 앱을 만들게 되었습니다.</p>
-<p>- 이 네비게이션 앱은 기존 네비게이션에서 할 수 없었던 <strong>노선대로 따라가는 네비게이션</strong>을 완벽하게 구현하였습니다.</p>
-<p>- 교차로의 좌/우/직진/유턴 시계방향으로 진입등. 아주 상세한 안내가 특징입니다.</p>
-<p>- 과속 카메라의 위치를 사용자가 직접 입력 가능하며 과속시 경고음을 발생합니다.</p>
-<p>- 모의주행 기능으로 미리 노선을 익힐수도 있습니다.</p>
-<p>- 위성지도/일반지도 사용이 가능하여 실감나는 안내를 받을수 있습니다.</p>
-<p>- 운행 중 화면을 보는것은 위험하기 때문에 음성만으로 안내를 받을수 있도록 했습니다.</p>
-<p>- 음성만으로도 실수 없이 노선을 따라가도록 세심하게 안내합니다.</p>
-<p>- 그 어떤 노선을 배차 받더라도 한 치의 오차 없이 운행을 완료할 수 있습니다.</p>
-<p>노선 익힌다고 휴일에 애써서 견습하고 실습하는 비생산적인 노동은 이제 떠나 보내세요.<br>
-    이제 아무 걱정 마시고 <strong>안전 운행에만 전념하세요.</strong></p>
-    <p>이메일 또는 카카오톡으로 문의 주십시오. 보통 12시간 이내에 앱과 상세한 사용법을 안내해 드립니다.</p>
-<a class="btn" href="https://play.google.com/store/apps/details?id=com.coscalabs.routeguide">[버스네비게이션] 플레이스토어 설치</a>
-<p class="sub">안드로이드 8.0 이상</p>
-<a class="btn" href="routeguide-updates.html">[버스네비게이션] 업데이트 내역 보기</a>
+<a class="install" href="https://play.google.com/store/apps/details?id=com.coscalabs.routeguide">플레이스토어에서 설치<small>안드로이드 8.0 이상</small></a>
+<div class="box warn"><b>지금은 경기도 버스 노선만 됩니다</b>서울, 인천, 각 지방은 아직 준비되지 않았습니다. 요청이 많은 지역은 노선을 제작해 추가합니다.</div>
+<h2>이런 앱입니다</h2>
+<div class="box">일반 내비게이션은 목적지까지 빠른 길을 찾습니다. 버스는 정해진 길로 가야 합니다. 이 앱은 <b>노선이 지나는 길 그대로</b> 안내합니다.</div>
+<div class="box">경기도에서 일하는 버스 승무원이 만들었습니다. 처음 맡은 노선을 익히는 어려움을 덜어 드리려고 만든 앱입니다.</div>
+<h2>할 수 있는 일</h2>
+<div class="grid">
+<div class="box d"><b>공식 노선 검색</b><span>버스 번호로 노선을 찾아 저장합니다.</span></div>
+<div class="box d"><b>교차로 안내</b><span>좌회전, 우회전, 직진, 유턴을 미리 말해 줍니다.</span></div>
+<div class="box d"><b>정류장 안내</b><span>다음 정류장까지 남은 거리를 보여 주고, 지날 때 소리로 알립니다.</span></div>
+<div class="box d"><b>음성 안내</b><span>화면을 꺼도 음성과 알림음이 계속 나옵니다.</span></div>
+<div class="box d"><b>과속 카메라</b><span>카메라 위치를 기록해 두면 가까워질 때 알리고, 과속하면 경고음을 냅니다.</span></div>
+<div class="box d"><b>모의 주행</b><span>운행하기 전에 노선을 미리 달려 보며 익힙니다.</span></div>
+<div class="box d"><b>일반 지도와 위성 지도</b><span>보기 편한 지도로 바꿀 수 있습니다.</span></div>
+<div class="box d"><b>노선 제작 요청</b><span>필요한 노선이 없으면 앱 메뉴에서 요청합니다.</span></div>
 </div>
+<h2>운전할 때</h2>
+<div class="box">운전 중에는 화면을 보지 말고 음성으로 들어 주십시오. 안내가 실제 도로와 다르면 도로 표지판을 먼저 따라 주십시오.</div>
+</main>
 </body>
 </html>
