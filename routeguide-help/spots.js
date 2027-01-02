@@ -134,21 +134,23 @@ function close() {
   pop = box = null;
 }
 
-// 누른 네모와 그 번호만 남기고 그림을 어둡게 덮는다. 네모에는 가는 녹색 선을 두른다.
+// 누른 네모와 그 번호는 그대로 두고, 다른 네모는 살짝만, 네모가 없는 곳은 많이 어둡게 덮는다. 누른 네모에는 가는 녹색 선을 두른다.
 function shade(wrap, n) {
   var W = wrap.spot[0], H = wrap.spot[1], all = wrap.spot[2], p = all[n];
   var whole = '<rect width="' + W + '" height="' + H + '" fill="#fff"/>';
   var hole = '<rect x="' + (p[0] + 2) + '" y="' + (p[1] + 2) + '" width="' + (p[2] - p[0] - 4) + '" height="' + (p[3] - p[1] - 4) + '" rx="' + (p[6] - 2) + '"';
   function dot(q, color) { return '<circle cx="' + q[4] + '" cy="' + q[5] + '" r="20" fill="' + color + '"/>'; }
-  var dim = '', line = '';
+  // 덮개를 이만큼만 남긴다(흰색이면 다 덮고 검은색이면 덮지 않는다).
+  var HALF = '#555', rest = '', dim = '', line = '';
   Object.keys(all).forEach(function (k) {
     var q = all[k];
     line += dot(q, '#000');
+    if (k !== n) rest += '<rect x="' + q[0] + '" y="' + q[1] + '" width="' + (q[2] - q[0]) + '" height="' + (q[3] - q[1]) + '" rx="' + q[6] + '" fill="' + HALF + '"/>';
     // 네모 안쪽에 통째로 든 다른 번호는 밝게 둔다.
-    if (k !== n && !(q[4] > p[0] + 20 && q[4] < p[2] - 20 && q[5] > p[1] + 20 && q[5] < p[3] - 20)) dim += dot(q, '#fff');
+    if (k !== n && !(q[4] > p[0] + 20 && q[4] < p[2] - 20 && q[5] > p[1] + 20 && q[5] < p[3] - 20)) dim += dot(q, HALF);
   });
   wrap.querySelector('img').insertAdjacentHTML('afterend', '<svg class="over" aria-hidden="true" viewBox="0 0 ' + W + ' ' + H + '">'
-    + '<mask id="dim" maskUnits="userSpaceOnUse" x="0" y="0" width="' + W + '" height="' + H + '">' + whole + hole + ' fill="#000"/>' + dim + dot(p, '#000') + '</mask>'
+    + '<mask id="dim" maskUnits="userSpaceOnUse" x="0" y="0" width="' + W + '" height="' + H + '">' + whole + rest + hole + ' fill="#000"/>' + dim + dot(p, '#000') + '</mask>'
     + '<mask id="line" maskUnits="userSpaceOnUse" x="0" y="0" width="' + W + '" height="' + H + '">' + whole + line + '</mask>'
     + '<rect x="24" y="28" width="' + (W - 48) + '" height="' + (H - 56) + '" fill-opacity=".5" mask="url(#dim)"/>'
     + hole + ' fill="none" stroke="#2E7D32" stroke-width="2.8" mask="url(#line)"/></svg>');
