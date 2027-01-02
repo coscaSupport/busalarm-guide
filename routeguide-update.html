@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>업데이트</title>
+<!-- 11.0.6부터의 앱이 화면 가운데에 띄우는 창이다. 글, 모양, 버튼을 여기서 바꾼다.
+     플레이스토어 버튼을 지우면 앱이 이 창을 띄우지 않는다. 이 창은 닫을 수 없어서, 그 버튼이 없으면 유저가 갇히기 때문이다. -->
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:transparent}
+body{display:flex;align-items:center;justify-content:center;padding:20px;font-family:sans-serif;color:#26323D;word-break:keep-all;overflow-wrap:anywhere;-webkit-tap-highlight-color:transparent}
+.window{display:flex;flex-direction:column;width:100%;max-width:420px;max-height:100%;background:#F1F5F9;border:1px solid #B7C7D4;border-radius:3px;overflow:hidden}
+h1{flex:none;padding:14px 16px;background:linear-gradient(#DCE9F2,#C5D8E5);color:#1B3347;font-size:18px;line-height:1.4}
+.text{flex:0 1 auto;min-height:0;overflow-y:auto;padding:14px 14px 6px}
+.text p{margin-bottom:8px;padding:9px 11px;background:#fff;border:1px solid #CFD8DC;border-left:4px solid #6189AB;font-size:15px;line-height:1.5}
+.bottom{flex:none;padding:6px 14px 14px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:8px 12px;border:0;border-radius:8px;background:linear-gradient(#2B6FD0,#174EA6);color:#fff;font:700 17px sans-serif;text-decoration:none;width:100%}
+.check{display:flex;align-items:center;gap:10px;min-height:44px;margin-bottom:10px;padding:8px 11px;background:#fff;border:1px solid #CFD8DC;font-size:15px}
+.check input{flex:none;width:20px;height:20px;accent-color:#174EA6}
+</style>
+</head>
+<body>
+<div class="window">
+<h1>새로운 업데이트가 있습니다</h1>
+<div class="text">
+<p>중요 업데이트가 포함되어 있습니다.</p>
+<p>업데이트한 뒤에 앱을 사용할 수 있습니다.</p>
+</div>
+<div class="bottom">
+<a class="btn" href="app://store"><svg width="24" height="26" viewBox="0 0 24 26" aria-hidden="true"><path d="M2 1 13 13 2 25z" fill="#00C3FF"/><path d="M2 1 17 9 13 13z" fill="#00E676"/><path d="M2 25 17 17 13 13z" fill="#FF3D47"/><path d="M17 9 23 13 17 17 13 13z" fill="#FFCE00"/></svg>플레이스토어에서 업데이트</a>
+</div>
+</div>
+</body>
+</html>
