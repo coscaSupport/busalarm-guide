@@ -1,4 +1,5 @@
 // 도움말 그림의 빨간 네모나 번호를 누르면 그 설명을 바로 곁에 띄운다(2027-01-02 코스카님 지시).
+// - 쪽이 열리면 보이는 그림의 1번 설명을 미리 띄우고, 그림 위에 누르라는 글을 둔다. 번호 설명은 접어 둔다.
 // - 상자나 다른 곳을 누르면 사라진다. 글은 그림 아래의 번호 설명에서 가져오므로 글은 각 쪽(html)에서만 고친다.
 // - 그림을 바꾸면 아래 표의 자리도 함께 바꾼다. 이 파일을 부르는 줄을 쪽에서 지우면 예전 방식으로 돌아간다.
 (function () {
@@ -64,14 +65,31 @@ css.textContent = '.wrap{position:relative;max-width:404px;margin:0 auto}'
   + '.hot{position:absolute;padding:0;border:0;background:transparent;cursor:pointer;border-radius:8px;-webkit-tap-highlight-color:transparent}'
   + '.hot.c{border-radius:50%}.hot.on{background:rgba(229,57,53,.22)}'
   + '.pop{position:absolute;z-index:5;width:max-content;max-width:min(270px,94%);background:#fff;border:2px solid #E53935;border-radius:8px;padding:9px 12px;box-shadow:0 4px 14px rgba(0,0,0,.35);font-size:15px;line-height:1.5;cursor:pointer}'
+  + '.hint{padding:8px 14px;font-weight:700;color:#C62828;text-align:center}'
+  + '.more{margin-bottom:10px}.more summary{cursor:pointer;list-style:none;text-align:center;font-weight:700;color:#1B3A93;background:linear-gradient(#fff,#E9F0F6)}'
+  + '.more summary::-webkit-details-marker{display:none}.more summary:after{content:" ▼"}.more[open] summary:after{content:" ▲"}'
   + '.pop b{display:block;color:#C62828}'
   + '.pop:after{content:"";position:absolute;width:10px;height:10px;background:#fff;border:solid #E53935;border-width:2px 0 0 2px;left:var(--x);top:var(--y);transform:rotate(var(--r))}';
 document.head.appendChild(css);
 
-// 그림 아래에서 번호가 [n]인 설명
+// 그림 아래의 번호 설명을 접는 칸에 넣는다.
+function fold(pic) {
+  var more = document.createElement('details');
+  more.className = 'more';
+  more.innerHTML = '<summary class="box">번호 설명 모두 보기</summary>';
+  while (pic.nextElementSibling && pic.nextElementSibling.classList.contains('n')) more.appendChild(pic.nextElementSibling);
+  pic.after(more);
+  var hint = document.createElement('div');
+  hint.className = 'box hint';
+  hint.textContent = '빨간 네모를 누르면 설명이 나옵니다';
+  pic.before(hint);
+}
+
+// 번호가 [n]인 설명
 function textOf(wrap, n) {
-  for (var e = wrap.parentNode.nextElementSibling; e && e.classList.contains('n'); e = e.nextElementSibling)
-    if (e.querySelector('i').textContent === n) return e.querySelector('div').innerHTML;
+  var rows = wrap.parentNode.nextElementSibling.querySelectorAll('.n');
+  for (var i = 0; i < rows.length; i++)
+    if (rows[i].querySelector('i').textContent === n) return rows[i].querySelector('div').innerHTML;
   return '';
 }
 
@@ -82,6 +100,7 @@ document.querySelectorAll('.pic img').forEach(function (img) {
   wrap.className = 'wrap';
   img.parentNode.insertBefore(wrap, img);
   wrap.appendChild(img);
+  fold(wrap.parentNode);
   function add(n, x0, y0, x1, y1, round) {
     var b = document.createElement('button');
     b.type = 'button';
@@ -139,5 +158,27 @@ document.addEventListener('click', function (e) {
   close();
   if (hot && hot !== was) open(hot);
 });
-addEventListener('resize', close);
+// 주소창이 숨을 때는 높이만 바뀌므로 닫지 않는다.
+var width = innerWidth;
+addEventListener('resize', function () { if (innerWidth !== width) { width = innerWidth; close(); } });
+
+// 쪽이 열리면 지금 보이는 그림의 1번 설명을 미리 띄운다. 1번이 화면 밖이면 보이는 것 가운데 첫 번호를 띄운다.
+function showFirst() {
+  var goal = location.hash && document.getElementById(location.hash.slice(1));
+  var nav = performance.getEntriesByType('navigation')[0];
+  // 설명을 접어 자리가 바뀌었으므로 물음표가 가리킨 곳으로 다시 맞춘다. 뒤로 와서 보던 자리는 그대로 둔다.
+  if (goal && !(nav && nav.type === 'back_forward')) goal.scrollIntoView();
+  var hots = document.querySelectorAll('.hot:not(.c)');
+  for (var i = 0; i < hots.length; i++) {
+    var b = hots[i].getBoundingClientRect();
+    if (b.top >= 0 && b.bottom <= innerHeight) { open(hots[i]); return; }
+  }
+  // 짧은 화면이라 보이는 네모가 하나도 없으면 그 그림의 1번이 보이게 내린다.
+  if (goal && goal.tagName !== 'H2') return;
+  var pic = (goal || document.querySelector('h2')).nextElementSibling;
+  while (pic && !pic.classList.contains('pic')) pic = pic.nextElementSibling;
+  var first = pic && pic.querySelector('.hot');
+  if (first) { first.scrollIntoView({ block: 'center' }); open(first); }
+}
+if (document.readyState === 'complete') showFirst(); else addEventListener('load', showFirst);
 })();
